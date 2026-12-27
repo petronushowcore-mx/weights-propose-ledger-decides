@@ -1,0 +1,66 @@
+Weights Propose, Code and the Ledger Decide - code, data and weights of rungs 1-2 of Our-Family
+Copyright (c) 2026 Maksim Barziankou (MxBv), The Urgrund RnD
+
+This repository is released under three licences, split by material. None of them
+permits commercial use.
+
+1. TEXTS - CC BY-NC-ND 4.0
+   SPDX-License-Identifier: CC-BY-NC-ND-4.0
+
+   Applies to every Markdown document (*.md) and every other prose document in the
+   repository.
+
+   You may copy and redistribute this material in any medium or format for
+   non-commercial purposes, provided you give appropriate credit and link to the
+   licence; you may not distribute adapted material. The full licence text is at
+   https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+   Attribution: Maksim Barziankou (MxBv), The Urgrund RnD, Our-Family.
+
+2. CODE - PolyForm Noncommercial License 1.0.0
+   SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+
+   Applies to the program code, which is every Python file (*.py) in the repository.
+
+   You may use, change and distribute this material for noncommercial purposes only,
+   as the licence defines them. The full licence text is at
+   https://polyformproject.org/licenses/noncommercial/1.0.0
+   Whoever gives others a copy of any part of the code also gives them that text or
+   its address, and the following line.
+
+Required Notice: Copyright 2026 Maksim Barziankou (MxBv)
+
+3. MODEL WEIGHTS AND MACHINE-READABLE FILES - CC BY-NC 4.0
+   SPDX-License-Identifier: CC-BY-NC-4.0
+
+   Applies to every file not covered by sections 1 and 2, including the model weights
+   with their checksums, JSON and JSONL files, compressed rows and manifests.
+
+   You may copy, redistribute and adapt this material for non-commercial purposes,
+   provided you give appropriate credit, link to the licence and state the changes
+   you made. The full licence text is at
+   https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+   Attribution: Maksim Barziankou (MxBv), The Urgrund RnD, Our-Family.
+
+   No model of another party stands behind the released weights. L0 was trained from
+   random initialization, and G0 was grown from L0.
+
+   This file, LICENSE, states the terms and is not itself licensed under any of them.
+   Between the three sections above and this sentence, every file the repository
+   holds is accounted for.
+
+NOT COVERED BY THESE LICENCES
+
+   The Navigational Cybernetics 2.5 core itself is a separate work under its own
+   terms. It is identified here by DOI 10.17605/OSF.IO/69XJV and SHA-256 in the
+   hand-off profile and, for its public revision 2.1, by DOI
+   10.17605/OSF.IO/NHTC5 in the paper. It is not distributed with this
+   repository. The deposit under the first DOI does not hold the file.
+
+   NC25OL and Coura are separate packages under their own licences; this
+   repository pins them by commit and checksum and does not relicense them.
+
+   None of the three licences grants any right in the names Navigational Cybernetics 2.5,
+   NC2.5, PETRONUS, The Urgrund Laboratheory or The Urgrund RnD beyond the
+   attribution required above.

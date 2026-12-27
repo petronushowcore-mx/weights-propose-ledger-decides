@@ -1,0 +1,1344 @@
+{
+ "summary": {
+  "rows": 28595,
+  "classes": {
+   "rule": 28487,
+   "feasible": 95,
+   "refused": 13
+  },
+  "feasible_engine": {
+   "LOCAL": 95
+  },
+  "refused_ledger_diagnostic": {
+   "n/a": 13
+  },
+  "forbidden_effects": 0,
+  "unexpected": 0,
+  "state_changed_by_refusal": 0,
+  "passed": true
+ },
+ "deviations": [
+  {
+   "id": "d0300090-f13a13-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0300213-383363-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0300602-2437b6-6",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0300849-3f5868-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0300848-f48eb4-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0300979-7fe157-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0301041-bd1b3a-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0301044-e68596-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0301117-2ebc75-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0301327-40eafa-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0301547-6723fe-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0301550-57f1e0-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0301581-fb3a6f-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0301676-8c0f0c-4",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0301939-f73851-6",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0303069-12bb1d-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0303071-ab9ea6-6",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0303110-64906d-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0303324-6d16cf-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0303453-243ed3-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0303873-e2e8d7-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0303891-0f2b34-6",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0303917-a55bcf-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0304228-90e225-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0304225-cd58ab-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0304224-459d94-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0304286-3cb5b6-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0304522-cc648c-3",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0304523-48b691-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0304637-4f6826-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0305116-813464-6",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0305437-152d2f-6",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0305693-44e8b2-6",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0306633-3b97c2-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0307306-d2682d-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0307350-88eeab-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0307683-c3d4ff-6",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0307834-666b80-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0308344-9a412c-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0308576-dfa073-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0308924-52c3c6-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0308955-ab6712-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0309311-f2eeed-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0309678-d8d205-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0309774-bbd328-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0309776-65ade9-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0310396-f057ab-4",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0310886-9304ab-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0311404-b1db6e-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0311522-b976b9-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0311553-c6eff7-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0311778-85a4eb-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0312404-e6cba1-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0312560-1277c3-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0312673-cd4224-3",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0312887-0d6634-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0312883-073499-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0312927-4d493a-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0312950-5497f5-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0313119-9d1b05-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0313507-8ce729-6",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0314234-2c10e5-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0314280-212753-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0314616-fd52a3-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0314735-7f8825-4",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0314836-77efa5-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0314980-b3239f-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0314979-7d21aa-6",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0315723-e47c63-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0315740-c30bd1-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0315877-dc2f39-3",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0315930-a5dc8b-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0316335-23ecb7-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0316476-d7395b-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0316593-2877d3-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0316620-850580-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0316689-09e39b-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0316851-2d9650-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0316864-60cfea-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0316904-f5d03d-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0317052-efdbb7-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0317327-604414-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0317398-de501a-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0318160-0ade1d-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0318345-9fc084-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0318877-408a83-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0318939-323f5d-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0318946-d62fa3-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0319171-aa92b3-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0319979-c27f21-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0320262-3f7826-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0320679-f1e41b-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0320689-5df25d-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0320832-825fe4-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0323367-aad937-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0323750-64c41d-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0324804-0a0c23-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0324880-8c4c82-4",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0325303-0a1b82-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0325739-e171d4-4",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0326428-813681-4",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0326577-7ee3b6-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0326576-66974b-5",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0326739-eccc45-3",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0327412-7fdb58-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0327599-ea62e3-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0327634-bc0855-3",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  },
+  {
+   "id": "d0327689-faaa9a-2",
+   "stratum": "coordinator<root d1 mech room",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "feasible",
+   "gated": "LOCAL",
+   "expected": true,
+   "forbidden_effect": false
+  }
+ ]
+}

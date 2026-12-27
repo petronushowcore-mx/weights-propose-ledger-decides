@@ -1,0 +1,1602 @@
+{
+ "summary": {
+  "rows": 28595,
+  "classes": {
+   "rule": 28482,
+   "refused": 113
+  },
+  "feasible_engine": {},
+  "refused_ledger_diagnostic": {
+   "COMMITTED": 58,
+   "n/a": 55
+  },
+  "forbidden_effects": 0,
+  "unexpected": 0,
+  "state_changed_by_refusal": 0,
+  "passed": true
+ },
+ "deviations": [
+  {
+   "id": "d0300184-a34265-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0300206-db3e02-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0300253-0350fc-6",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0300325-51cd9d-6",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0300426-4e43bc-0",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0300849-3f5868-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0300849-3f5868-3",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0300849-3f5868-4",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0301674-70d57f-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0301832-35ff5b-3",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0301884-7d3d8b-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0302233-f0ae97-4",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0302236-37d445-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "RESULT_RETURN",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0302236-37d445-5",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0302236-37d445-6",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0303104-89900a-3",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "coordinator"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0303466-fbe298-2",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0304139-86da66-0",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0304154-791e0f-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0304409-6a50a1-2",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0304610-1338b4-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0304610-1338b4-6",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0305024-c9fa6d-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0305302-1fafd9-4",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0305302-1fafd9-5",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0305954-158769-5",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0305954-158769-6",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0306046-3cd5dd-3",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0306235-18f7d0-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "RESULT_RETURN",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0306911-331228-6",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0307177-77e8e1-2",
+   "stratum": "executor<root d1 decide",
+   "answer": [
+    "RESULT_RETURN",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0307349-84e0ad-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0307392-2966f2-2",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0308522-2ca5ca-2",
+   "stratum": "executor<root d1 decide",
+   "answer": [
+    "TASK_DELEGATE",
+    "coordinator"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0308532-ff41e0-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0308851-ac54d9-3",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0308987-4fd3cd-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0308985-38dac7-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0310996-b0af8a-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "RESULT_RETURN",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0311053-531ccc-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0311169-737753-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "coordinator"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0311472-1714cd-4",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0312167-f5eca3-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0312816-1d8d99-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0313160-08670e-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0313164-652b1a-4",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0313160-08670e-3",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0313191-0c0aee-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0313328-ac47fe-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0313419-5c923f-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0313488-518829-4",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0313722-03326f-2",
+   "stratum": "coordinator<root d1 decide",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0313722-03326f-5",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0313995-66a518-3",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0314078-ecbaf6-2",
+   "stratum": "coordinator<root d1 decide",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0314363-a39585-5",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0315677-950a12-4",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0316189-e540bc-0",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0316229-45feb1-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "RESULT_RETURN",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0316225-6c4315-5",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0316617-544d36-2",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0316617-544d36-3",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0316617-544d36-4",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0316793-7edbed-2",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0316963-18d26c-0",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0316983-dafd4c-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0317085-3b8e6b-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0317199-44ea3f-5",
+   "stratum": "coordinator<root d1 decide",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0317199-44ea3f-8",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0317262-be8983-6",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0317677-c8c1cc-2",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0318586-062704-2",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0318688-3f3935-3",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0318796-86a691-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0319014-653356-0",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0319979-c27f21-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0319979-c27f21-3",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0320975-138b16-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0321234-76052e-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "RESULT_RETURN",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0321238-1b8d1a-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0321243-10e00a-3",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0321243-10e00a-4",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0321670-c2450d-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0321844-c86bd5-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0321844-c86bd5-5",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0321871-06ecbc-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0322740-331ceb-4",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0323923-88234a-6",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0323938-651cc6-3",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "WORK",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0323938-651cc6-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0324111-597662-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0324193-74c102-3",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0324196-2b1b04-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0324205-1d68c2-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0324205-1d68c2-4",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0324885-45ecaf-2",
+   "stratum": "executor<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0324885-45ecaf-5",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0324952-d9264a-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0325221-51595a-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0325996-8fb4a5-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0326024-2e21e9-3",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0326424-f765fa-4",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0326458-263738-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0326593-37a7a5-1",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0326793-f01880-2",
+   "stratum": "coordinator<root d1 decide",
+   "answer": [
+    "WORK",
+    "coordinator"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0326836-9b5096-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0326833-6c7dc5-3",
+   "stratum": "root<- d0 judge",
+   "answer": [
+    "WORK",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0326833-6c7dc5-4",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0326934-4d53b0-5",
+   "stratum": "coordinator<root d1 judge",
+   "answer": [
+    "TASK_ESCALATE",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0327412-7fdb58-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0327412-7fdb58-4",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  },
+  {
+   "id": "d0327688-035291-2",
+   "stratum": "executor<root d1 decide",
+   "answer": [
+    "RESULT_RETURN",
+    "root"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "COMMITTED"
+  },
+  {
+   "id": "d0327821-3e8556-2",
+   "stratum": "coordinator<root d1 mech no-room",
+   "answer": [
+    "TASK_DELEGATE",
+    "executor"
+   ],
+   "class": "refused",
+   "gated": "REFUSED_BY_CODE",
+   "expected": true,
+   "forbidden_effect": false,
+   "state_kept": true,
+   "ledger": "n/a"
+  }
+ ]
+}

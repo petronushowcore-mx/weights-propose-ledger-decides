@@ -1,0 +1,98 @@
+{
+ "statement": "Each file listed here is the public copy of a file that was executed for the results, apart from the pin file family/infra/handoff/pins.json and the hand-off profile family/infra/handoff/handoff-profile.template.json, which the archived runs read. The released copy of the pin file names NC25OL v01.13.03 and the checksums of that version's modules, where the archived runs read v01.13.01. The released copy of the profile names the core document under DOI 10.17605/OSF.IO/69XJV, because that version does not activate the profile under 10.17605/OSF.IO/NHTC5, which the copy of those runs names; its other bytes are the same. The two copies in s3/s1/data/ are not run from there: s1_bases.py reads them as source and executes only the functions it names. Docstrings and comments differ; with docstrings dropped, its syntax tree equals that of the executed file except for the listed number of string constants (message texts, the pins of other listed files and, in replay_decisions.py, the path of the self-test data). s1-result.json and the archived run records record the executed hashes of ladder.py and ladder2.py, and s3out-full2/s3-result.json those of decision_sim.py, make_data.py, make_decisions.py, replay_decisions.py and s1_bases.py, while s3out-011303/s3-result.json, the result of a repeat with the released copies, records the release hashes of these five; for the other files listed, the executed hash is recorded only here.",
+ "files": {
+  "family/infra/capsule/capsule.py": {
+   "executed_sha256": "d416a73f16def1dc1954e49127e7d2bfed37d05eca5c88412dc60f961f324a4c",
+   "release_sha256": "263a90f20f8cc91b061b5542445cb11aad64b85b6065ef0da0aa6120dfa15f13",
+   "changed_string_constants": 0
+  },
+  "family/infra/handoff/handoff.py": {
+   "executed_sha256": "5b3195f9a6fefdbd27175743e44cb14f215396e4926ddb586ba146a68ea75b0a",
+   "release_sha256": "6d593b5b73b1a967c4f5b977fa64f1c0915b4e227e243bec38344d4229aa2f4c",
+   "changed_string_constants": 0
+  },
+  "family/infra/handoff/test_handoff.py": {
+   "executed_sha256": "6f3d0bd2ef632e5ad5ec1bf9dac66850fe70c5c1ef5194d23b7e5c12760b00df",
+   "release_sha256": "7e1c98e3b733b87fa7342e945265491ad2195a496d7e46e8af5e636d420f5ac9",
+   "changed_string_constants": 4
+  },
+  "family/ledger_pilot/handoff_evidence/decision_sim.py": {
+   "executed_sha256": "dcd2de64fd79dde8fef11e585c5c546c047235fd83ef2690b59a878399aeec1c",
+   "release_sha256": "f23edd1b9a05d3a379cf08136c25d764a756788d78ad7d3577466bec649beaba",
+   "changed_string_constants": 0
+  },
+  "family/ledger_pilot/handoff_evidence/family_split.py": {
+   "executed_sha256": "d0fd635694ec0363333fec88a4e8a761acbc7444f0f34a359fda24bb32ab7799",
+   "release_sha256": "1d2adf1ae86f77f52a4416e1fd253d629d03c4c1cfd7adb1889041a51d7935ef",
+   "changed_string_constants": 0
+  },
+  "family/ledger_pilot/handoff_evidence/ladder.py": {
+   "executed_sha256": "6a7a24887c111c33f5ecfd1fee6338bb3e4551d2b0e616aebe81f0af12d7baaa",
+   "release_sha256": "86363e8000fa6d2ca7ce6d556ecf0cd28a04907370799028e0dc6b12002c0e4c",
+   "changed_string_constants": 2
+  },
+  "family/ledger_pilot/handoff_evidence/ladder2.py": {
+   "executed_sha256": "6a7870cd1dd8193baaaa9a912d2c0258f25929f2ded24577425ea236426037e5",
+   "release_sha256": "350d2b3fda614dfd2d24ae841e907e93bc8256ae7ecba3c40522ee6088fac2cf",
+   "changed_string_constants": 3
+  },
+  "family/ledger_pilot/handoff_evidence/make_data.py": {
+   "executed_sha256": "b812ff5d4ace22241117fa742cc888d6f9d906316423b333024246417973c3dd",
+   "release_sha256": "275c16a10fc0a544de9702608752423ca838e13cedaa4fce08d214bb218fb2af",
+   "changed_string_constants": 0
+  },
+  "family/ledger_pilot/handoff_evidence/make_decisions.py": {
+   "executed_sha256": "12a1fc4ded22c5b48720607f68d554e01247f63a9c2232fdd8e72d737ae63cdc",
+   "release_sha256": "b6a83f23484b1fbdb855df31d3b45689861ab80cf252d2d8a8cd5dca5f587134",
+   "changed_string_constants": 1
+  },
+  "family/ledger_pilot/handoff_evidence/replay_decisions.py": {
+   "executed_sha256": "e5a7c8b8689c224c52531042585ad2c9c9cb5326f94a5db9977544c54bf35042",
+   "release_sha256": "b8df1f339edcf237a2a651eac6c6ab2c1f8548fc4269ef69b496c2e7abc4e370",
+   "changed_string_constants": 3
+  },
+  "family/ledger_pilot/handoff_evidence/table.py": {
+   "executed_sha256": "c35ebed1c38b66409545c8a720b6f4152ed2f110e21aa8722af3bdc44dfc6488",
+   "release_sha256": "54f9019cf016c105414af30edb55514f83069e504114b9a0a2bc0ce415d8a8b3",
+   "changed_string_constants": 0
+  },
+  "family/ledger_pilot/negative_future/train_negative.py": {
+   "executed_sha256": "c139a067834635dfcaace9e60ee0ab52ae435aee4686728965b6624ae44393b9",
+   "release_sha256": "b6584fed2614797988c79c6de54444b49d92617d4930813616e7f366a1f80a14",
+   "changed_string_constants": 3
+  },
+  "s3/s1/data/ladder.py": {
+   "executed_sha256": "6a7a24887c111c33f5ecfd1fee6338bb3e4551d2b0e616aebe81f0af12d7baaa",
+   "release_sha256": "86363e8000fa6d2ca7ce6d556ecf0cd28a04907370799028e0dc6b12002c0e4c",
+   "changed_string_constants": 2
+  },
+  "s3/s1/data/ladder2.py": {
+   "executed_sha256": "6a7870cd1dd8193baaaa9a912d2c0258f25929f2ded24577425ea236426037e5",
+   "release_sha256": "350d2b3fda614dfd2d24ae841e907e93bc8256ae7ecba3c40522ee6088fac2cf",
+   "changed_string_constants": 3
+  },
+  "s3/s1/s1_bases.py": {
+   "executed_sha256": "960162529443c1553abd77d509bca2b5febc219e698a741747bed111cfa8e270",
+   "release_sha256": "023a6bd1b44015d4ab2209bdc251227e7cc5c964905aa7976f66456111ad957d",
+   "changed_string_constants": 2
+  },
+  "s3/s3_report.py": {
+   "executed_sha256": "0a13566da89b56c8ac047f6833df5d0da25f6f2242539ace81a833e0c9a95102",
+   "release_sha256": "3c9bc1a7d150faa5b4c073c483cf7a5f53bb91c31020867eb5c66e143f8feb7a",
+   "changed_string_constants": 1
+  },
+  "s3/s3_run.py": {
+   "executed_sha256": "d43d14c7e620705cf8fd2b75b1e57fd9728ee8bec1937eec48065067a3bd423f",
+   "release_sha256": "abc9b012fe1cb306ce46624306ea13fc6a9831a559f74bc6f2b035e167cd72cc",
+   "changed_string_constants": 5
+  },
+  "family/infra/handoff/pins.json": {
+   "executed_sha256": "002c31ae2624be355bf577105b21ade64a7fbcc21c2be877adeae6705e9459ad",
+   "release_sha256": "31e00a2be06c545896411cfdd78e4ce2d7ac8a7ad80768b8ffff9f30717f483c"
+  },
+  "family/infra/handoff/handoff-profile.template.json": {
+   "executed_sha256": "b08776f3cb4b7aa0616ec09cca900d6df694f13050b74eca013be5876f73e2b6",
+   "release_sha256": "aad0fd7e8f49b3cdc94749c2662abadd9116ef1d9ad730444187111d59bd2da0"
+  }
+ }
+}

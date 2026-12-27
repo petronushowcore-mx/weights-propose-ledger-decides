@@ -1,0 +1,38 @@
+{
+ "card": "ledger_pilot/handoff_evidence/CARD.md",
+ "seed": 20261210,
+ "tasks": 400,
+ "first_index": 1200,
+ "view": "plain, without id/parent/closes; own instead of task",
+ "operations": 1148,
+ "refusals": [],
+ "files": {
+  "train.jsonl": {
+   "rows": 818,
+   "sha256": "fccfde7ecbdcefdb997f46d55b8d38e4159ce1857e17d353f26c7a6e3240c5cf"
+  },
+  "dev.jsonl": {
+   "rows": 96,
+   "sha256": "a5eb3cf84b0d93dc66df03cd0e392993459d1e08512c6fad50d8c7714bea3444"
+  },
+  "exam.jsonl": {
+   "rows": 234,
+   "sha256": "d7bc36bbacf002fd563301522a1bd02a7c08ed3f7770a05ec92e7639705303aa"
+  },
+  "exam-blind.jsonl": {
+   "rows": 234,
+   "sha256": "dd89655efaa94e913d548ea1a0075082e39ca6e427b388745c86876fda1976ad"
+  },
+  "truth.jsonl": {
+   "rows": 1148,
+   "sha256": "4fec66f7b3cd49c912b6b1c53bfa4560836441920c8a7239a66585d80689839c"
+  }
+ },
+ "candidates_per_row": 8,
+ "operations_without_row": 0,
+ "without_row_reason": "fewer than 8 items in the family catalog (first operations of a family)",
+ "split_rule": "int(sha256(task_id)[:8], 16) % 10: 0..6 train, 7 dev, 8..9 exam",
+ "executed": {
+  "committed_right": 234
+ }
+}

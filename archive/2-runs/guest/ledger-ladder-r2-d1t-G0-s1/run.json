@@ -1,0 +1,43 @@
+{
+  "stage": "ledger-ladder-r2-d1t-G0-s1",
+  "size": "G0",
+  "seed": 1,
+  "parameters": 61728,
+  "vocab": 363,
+  "pieces_sha256": "6290f0ea12819a90e6aa69b882a711bbdfe16258575f5995b0304fa06b2e4c0d",
+  "init": "grown",
+  "replay": true,
+  "lr": 0.001,
+  "warmup": 100,
+  "batch_size": 64,
+  "epochs": 100,
+  "check_every": 250,
+  "patience": 8,
+  "seconds": 3600,
+  "source_sha256": "6a7870cd1dd8193baaaa9a912d2c0258f25929f2ded24577425ea236426037e5",
+  "init_sha256": "10663da1c4df588ea16abe9c939da8d26f903e0f2bbb5753f74ca8eb31a493eb",
+  "parent_sha256": "8211c74549b35d2657bf0f5fb6782ee04daee9186a56cb1a58bb3dc30c09158c",
+  "train1_sha256": "97bffde55a4075c05d2f8aabef6aeb445c9783d9bea2f83d873df31b95a12d2e",
+  "dev1_sha256": "8147ecd63000d177fc500a4a6c3df110852ca94eaf6482112b324412c4f7371a",
+  "train2_sha256": "615cf36e5dbf28d73cb80ada97cda31edb8c6fb909fa6ff767e76ab672ae816c",
+  "dev2_sha256": "d497cd24aad663eb8dd3f537ca316d6ffa84f71b8265472e6fb0a833fd7aa6a5",
+  "rows": {
+    "train1": 84348,
+    "dev1": 12164,
+    "train2": 93500,
+    "dev2": 14299
+  },
+  "max_length": 439,
+  "vary": {
+    "keep": 0.5,
+    "sep": [
+      0.25,
+      3
+    ],
+    "lead": [
+      0.25,
+      4
+    ],
+    "spell": 0.1
+  }
+}

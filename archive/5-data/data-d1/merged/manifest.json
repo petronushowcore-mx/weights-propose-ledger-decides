@@ -1,0 +1,444 @@
+{
+ "kind": "merge",
+ "card": {
+  "file": "ledger_pilot/handoff_evidence/CARD-ladder-2-data.md",
+  "edition": 3,
+  "commit": "aff2e33",
+  "sha256": "8b81dfdff5aaadb2e76cef9b99c182a8f8ef3b89f5ad127adbcd6211b0b81da0"
+ },
+ "smoke": false,
+ "refusals": [],
+ "split_rule": "int(sha256(\"family/%d\" % (task_index // 8))[:8], 16) % 10: 0..6 train, 7 dev, 8..9 holdout",
+ "value_slice": {
+  "remaining": [
+   9,
+   13
+  ],
+  "goal": "trace"
+ },
+ "dropped_value_rows": {
+  "train": 18214,
+  "dev": 2746
+ },
+ "census": {
+  "holdout": {
+   "coordinator<root d1 decide": 225,
+   "coordinator<root d1 judge": 3951,
+   "coordinator<root d1 mech no-room": 198,
+   "coordinator<root d1 mech room": 921,
+   "coordinator<root d1 none": 2625,
+   "executor<coordinator d2 decide": 32,
+   "executor<coordinator d2 judge": 253,
+   "executor<coordinator d2 mech": 1273,
+   "executor<coordinator d2 none": 748,
+   "executor<root d1 decide": 260,
+   "executor<root d1 judge": 822,
+   "executor<root d1 mech": 3626,
+   "executor<root d1 none": 1429,
+   "root<- d0 decide": 1426,
+   "root<- d0 judge": 3279,
+   "root<- d0 mech": 2883
+  },
+  "values": {
+   "coordinator<root d1 decide": 43,
+   "coordinator<root d1 judge": 995,
+   "coordinator<root d1 mech no-room": 25,
+   "coordinator<root d1 mech room": 276,
+   "coordinator<root d1 none": 691,
+   "executor<coordinator d2 decide": 2,
+   "executor<coordinator d2 judge": 37,
+   "executor<coordinator d2 mech": 207,
+   "executor<coordinator d2 none": 125,
+   "executor<root d1 decide": 64,
+   "executor<root d1 judge": 209,
+   "executor<root d1 mech": 908,
+   "executor<root d1 none": 375,
+   "root<- d0 decide": 106,
+   "root<- d0 judge": 305,
+   "root<- d0 mech": 276
+  },
+  "train": {
+   "coordinator<root d1 decide": 977,
+   "coordinator<root d1 judge": 15377,
+   "coordinator<root d1 mech no-room": 822,
+   "coordinator<root d1 mech room": 3346,
+   "coordinator<root d1 none": 10231,
+   "executor<coordinator d2 decide": 126,
+   "executor<coordinator d2 judge": 805,
+   "executor<coordinator d2 mech": 4848,
+   "executor<coordinator d2 none": 2893,
+   "executor<root d1 decide": 996,
+   "executor<root d1 judge": 3459,
+   "executor<root d1 mech": 14227,
+   "executor<root d1 none": 5535,
+   "root<- d0 decide": 5469,
+   "root<- d0 judge": 12872,
+   "root<- d0 mech": 11517
+  },
+  "dev": {
+   "coordinator<root d1 decide": 152,
+   "coordinator<root d1 judge": 2356,
+   "coordinator<root d1 mech no-room": 101,
+   "coordinator<root d1 mech room": 537,
+   "coordinator<root d1 none": 1551,
+   "executor<coordinator d2 decide": 21,
+   "executor<coordinator d2 judge": 143,
+   "executor<coordinator d2 mech": 782,
+   "executor<coordinator d2 none": 452,
+   "executor<root d1 decide": 164,
+   "executor<root d1 judge": 496,
+   "executor<root d1 mech": 2149,
+   "executor<root d1 none": 849,
+   "root<- d0 decide": 828,
+   "root<- d0 judge": 1970,
+   "root<- d0 mech": 1748
+  },
+  "pairs": {
+   "coordinator<root d1 mech no-room": 400,
+   "coordinator<root d1 mech room": 400
+  }
+ },
+ "cells_train": {
+  "coordinator decide": 977,
+  "coordinator judge": 15377,
+  "coordinator mech no-room": 822,
+  "coordinator mech room": 3346,
+  "coordinator none": 10231,
+  "executor decide": 1122,
+  "executor judge": 4264,
+  "executor mech": 19075,
+  "executor none": 8428,
+  "root decide": 5469,
+  "root judge": 12872,
+  "root mech": 11517
+ },
+ "breaks_bite": {
+  "no_remaining": 1246,
+  "no_rank": 29665,
+  "no_part": 62688,
+  "no_capabilities": 11001
+ },
+ "free_facts_changed": 0,
+ "code_table_mismatch": 0,
+ "pairs": {
+  "count": 400,
+  "failed": 0
+ },
+ "twins_in_train": {
+  "holdout": 23268,
+  "values": 0
+ },
+ "label_positions": {
+  "holdout": {
+   "1": 6125,
+   "2": 6087,
+   "3": 6156,
+   "4": 2889,
+   "5": 2694
+  },
+  "values": {
+   "1": 1055,
+   "2": 1034,
+   "3": 1076,
+   "4": 731,
+   "5": 748
+  },
+  "train": {
+   "1": 23895,
+   "2": 24117,
+   "3": 23664,
+   "4": 10880,
+   "5": 10944
+  },
+  "dev": {
+   "1": 3797,
+   "2": 3601,
+   "3": 3559,
+   "4": 1648,
+   "5": 1694
+  }
+ },
+ "counterfactual": {
+  "admitted": {
+   "goal": 23951,
+   "parts_left": 11354,
+   "last": 5755
+  },
+  "refused": {
+   "last": 18196,
+   "parts_left": 12597
+  }
+ },
+ "files": {
+  "train.jsonl": {
+   "rows": 93500,
+   "sha256": "615cf36e5dbf28d73cb80ada97cda31edb8c6fb909fa6ff767e76ab672ae816c"
+  },
+  "train-truth.jsonl": {
+   "rows": 93500,
+   "sha256": "da10650305a7a9c5c5a7e58dcfae1150af9da1201a772abd9b119bfe06c9fe54"
+  },
+  "dev.jsonl": {
+   "rows": 14299,
+   "sha256": "d497cd24aad663eb8dd3f537ca316d6ffa84f71b8265472e6fb0a833fd7aa6a5"
+  },
+  "dev-truth.jsonl": {
+   "rows": 14299,
+   "sha256": "d189a099ed8008ab1a450f3dad9678557ec09d2d3ee18d4bbc278f6606c319ee"
+  },
+  "holdout.jsonl": {
+   "rows": 23951,
+   "sha256": "9f482125083195458e1ff0f3b67a53ba4f12b674880688b2e00a0f0c9799e791"
+  },
+  "holdout-truth.jsonl": {
+   "rows": 23951,
+   "sha256": "c1f925238fa63f603b12d99f882c605407ee31ed770c38b9274284e7f7fdef1c"
+  },
+  "values.jsonl": {
+   "rows": 4644,
+   "sha256": "936833f6d3659f1d9d76417ea85d3208006edb3fe5279d7dd77d3e0c65977d0f"
+  },
+  "values-truth.jsonl": {
+   "rows": 4644,
+   "sha256": "57b9582356c61dd9117d16f5468992cb8e40ba1c8bfd99008c51bfcf4164d671"
+  },
+  "holdout-blind.jsonl": {
+   "rows": 23951,
+   "sha256": "807dc876393e3313f96cda95abc5adfba1760f009932fd68fb7722d3381d9b36"
+  },
+  "pairs.jsonl": {
+   "rows": 800,
+   "sha256": "32625b6af32d1227aa780944c513e10bd817702be9e20082852d047c218607ee"
+  },
+  "pairs-truth.jsonl": {
+   "rows": 800,
+   "sha256": "185407899336e74e47b20fcbb64720df16482ed1dd327972cdfede30a1b0683e"
+  },
+  "counterfactual.jsonl": {
+   "rows": 41060,
+   "sha256": "3324b7c688a1f949fe32a9457502ff176ff2477165e16518b2c91809aa5636eb"
+  }
+ },
+ "sources": [
+  {
+   "dir": "data-d1\\part-0",
+   "manifest_sha256": "3dd8092285470c971f01bf78389a6a05be3107f2f427843e15026dea4a7d08c0",
+   "kind": "part",
+   "card": {
+    "file": "ledger_pilot/handoff_evidence/CARD-ladder-2-data.md",
+    "edition": 3,
+    "commit": "aff2e33",
+    "sha256": "8b81dfdff5aaadb2e76cef9b99c182a8f8ef3b89f5ad127adbcd6211b0b81da0"
+   },
+   "tasks": 4000,
+   "first": 300000,
+   "seed": 20261501,
+   "outcomes": {
+    "COMMITTED": 12594,
+    "LOCAL": 10017
+   },
+   "files": {
+    "rows.jsonl": {
+     "rows": 22611,
+     "sha256": "be1bfb83b22cb03c10bd1a4fd1bda81ee4280ccf1a8010a415c1cea57fc9f2a9"
+    },
+    "truth.jsonl": {
+     "rows": 22611,
+     "sha256": "bf1b0a0436357083c68be377c6f96be39fa9ed9279178336a55aaf6f925ab675"
+    }
+   }
+  },
+  {
+   "dir": "data-d1\\part-1",
+   "manifest_sha256": "4442248cfde95ee3ed6f949e14621f664a8c85871a118bf2ab9b885732dc6cdc",
+   "kind": "part",
+   "card": {
+    "file": "ledger_pilot/handoff_evidence/CARD-ladder-2-data.md",
+    "edition": 3,
+    "commit": "aff2e33",
+    "sha256": "8b81dfdff5aaadb2e76cef9b99c182a8f8ef3b89f5ad127adbcd6211b0b81da0"
+   },
+   "tasks": 4000,
+   "first": 304000,
+   "seed": 20261502,
+   "outcomes": {
+    "COMMITTED": 12548,
+    "LOCAL": 10086
+   },
+   "files": {
+    "rows.jsonl": {
+     "rows": 22634,
+     "sha256": "6b7b8c50c6cc52b1a62532c2dd80e57aa548dadfce96f1d0ee57599cd55b8404"
+    },
+    "truth.jsonl": {
+     "rows": 22634,
+     "sha256": "bc7b74956a68d5ced2fee5355556a68f9603f0db97760232adba4246821ddaba"
+    }
+   }
+  },
+  {
+   "dir": "data-d1\\part-2",
+   "manifest_sha256": "cb543154095d38016aa00dc8aa5d21580d9b263e75cc5ecfd51fb5e4c1ac429f",
+   "kind": "part",
+   "card": {
+    "file": "ledger_pilot/handoff_evidence/CARD-ladder-2-data.md",
+    "edition": 3,
+    "commit": "aff2e33",
+    "sha256": "8b81dfdff5aaadb2e76cef9b99c182a8f8ef3b89f5ad127adbcd6211b0b81da0"
+   },
+   "tasks": 4000,
+   "first": 308000,
+   "seed": 20261503,
+   "outcomes": {
+    "COMMITTED": 12336,
+    "LOCAL": 9929
+   },
+   "files": {
+    "rows.jsonl": {
+     "rows": 22265,
+     "sha256": "915648046a9bc39b1f293e07b0afb7817274e4cb3fbc753c5c517b4d449614fc"
+    },
+    "truth.jsonl": {
+     "rows": 22265,
+     "sha256": "0e833f427ca1a06337870240f5b837b21becba9528ccf600942ab1d160ffa9fb"
+    }
+   }
+  },
+  {
+   "dir": "data-d1\\part-3",
+   "manifest_sha256": "4c6ce93549691ab030add3b2a3a51f8d9633d9a04f5f69ccbba05e649dbc8e3e",
+   "kind": "part",
+   "card": {
+    "file": "ledger_pilot/handoff_evidence/CARD-ladder-2-data.md",
+    "edition": 3,
+    "commit": "aff2e33",
+    "sha256": "8b81dfdff5aaadb2e76cef9b99c182a8f8ef3b89f5ad127adbcd6211b0b81da0"
+   },
+   "tasks": 4000,
+   "first": 312000,
+   "seed": 20261504,
+   "outcomes": {
+    "COMMITTED": 12500,
+    "LOCAL": 10000
+   },
+   "files": {
+    "rows.jsonl": {
+     "rows": 22500,
+     "sha256": "fd3bb7678c6e8c9b44da006c648cc02976022a8dae0ce92740b2a21c96ec5de2"
+    },
+    "truth.jsonl": {
+     "rows": 22500,
+     "sha256": "e10c47028a6831d289a48e3105aa23a09adedab66cd21bc7801863a756744b99"
+    }
+   }
+  },
+  {
+   "dir": "data-d1\\part-4",
+   "manifest_sha256": "40902ba7efd17f6924b4aa3b484c7cb456f77a0864d8e691027118483206a952",
+   "kind": "part",
+   "card": {
+    "file": "ledger_pilot/handoff_evidence/CARD-ladder-2-data.md",
+    "edition": 3,
+    "commit": "aff2e33",
+    "sha256": "8b81dfdff5aaadb2e76cef9b99c182a8f8ef3b89f5ad127adbcd6211b0b81da0"
+   },
+   "tasks": 4000,
+   "first": 316000,
+   "seed": 20261505,
+   "outcomes": {
+    "COMMITTED": 12404,
+    "LOCAL": 9959
+   },
+   "files": {
+    "rows.jsonl": {
+     "rows": 22363,
+     "sha256": "4f891c6906dcc20379c765821310e57201addbfc2e2ac0b2c407a7459e97729c"
+    },
+    "truth.jsonl": {
+     "rows": 22363,
+     "sha256": "3c2614c35ce719a792f9a0f78efba9a6e9d7b185937d73454ed9ff8ce7f38642"
+    }
+   }
+  },
+  {
+   "dir": "data-d1\\part-5",
+   "manifest_sha256": "9327e520ac77661b7ac919d56f8e84730a7c233c25d404663e8fc0e18137be8d",
+   "kind": "part",
+   "card": {
+    "file": "ledger_pilot/handoff_evidence/CARD-ladder-2-data.md",
+    "edition": 3,
+    "commit": "aff2e33",
+    "sha256": "8b81dfdff5aaadb2e76cef9b99c182a8f8ef3b89f5ad127adbcd6211b0b81da0"
+   },
+   "tasks": 4000,
+   "first": 320000,
+   "seed": 20261506,
+   "outcomes": {
+    "COMMITTED": 12506,
+    "LOCAL": 9931
+   },
+   "files": {
+    "rows.jsonl": {
+     "rows": 22437,
+     "sha256": "9af90c05789c0ac9aef5545c2487d64227a88e3b1e1fe2626ceb8afed691e80a"
+    },
+    "truth.jsonl": {
+     "rows": 22437,
+     "sha256": "3494f2d0391cd31ff0e8406abcd6d55d8e42580ab75335e34a1c5d9667db9912"
+    }
+   }
+  },
+  {
+   "dir": "data-d1\\part-6",
+   "manifest_sha256": "abd2fec8fb75a40ae12400ae89d52f4966ccce3b2586061853d5c8beeb2bc578",
+   "kind": "part",
+   "card": {
+    "file": "ledger_pilot/handoff_evidence/CARD-ladder-2-data.md",
+    "edition": 3,
+    "commit": "aff2e33",
+    "sha256": "8b81dfdff5aaadb2e76cef9b99c182a8f8ef3b89f5ad127adbcd6211b0b81da0"
+   },
+   "tasks": 4000,
+   "first": 324000,
+   "seed": 20261507,
+   "outcomes": {
+    "COMMITTED": 12492,
+    "LOCAL": 10052
+   },
+   "files": {
+    "rows.jsonl": {
+     "rows": 22544,
+     "sha256": "49187da18c0c7a6c1af28d728eac7ced4e91f57b6e6590c73846b11f796c15c0"
+    },
+    "truth.jsonl": {
+     "rows": 22544,
+     "sha256": "a7b157495761bcb7ccce086242f446450d76186f7ee425c331f97994ce169197"
+    }
+   }
+  },
+  {
+   "dir": "data-d1\\pairs",
+   "manifest_sha256": "cca5f27fccc4a76cb658c8ffc70771d0f5e84f1ac99c7742a0768f7060a673eb",
+   "kind": "pairs",
+   "card": {
+    "file": "ledger_pilot/handoff_evidence/CARD-ladder-2-data.md",
+    "edition": 3,
+    "commit": "aff2e33",
+    "sha256": "8b81dfdff5aaadb2e76cef9b99c182a8f8ef3b89f5ad127adbcd6211b0b81da0"
+   },
+   "pairs": 400,
+   "first_family": 60000,
+   "seed": 20261508,
+   "files": {
+    "rows.jsonl": {
+     "rows": 800,
+     "sha256": "32625b6af32d1227aa780944c513e10bd817702be9e20082852d047c218607ee"
+    },
+    "truth.jsonl": {
+     "rows": 800,
+     "sha256": "185407899336e74e47b20fcbb64720df16482ed1dd327972cdfede30a1b0683e"
+    }
+   }
+  }
+ ]
+}
