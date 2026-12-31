@@ -2,7 +2,7 @@
  "environment": {
   "python": "3.14.4",
   "packages": {},
-  "external": {"NC25OL": "01.13.03", "Coura": "0.2.0"},
+  "external": {"NC25OL": "01.13.04", "Coura": "0.2.0"},
   "variables": {
    "NC25OL_ROOT": "the checkout of NC25OL at the commit that family/infra/handoff/pins.json names",
    "COURA_ROOT": "the checkout of Coura at the commit that family/infra/handoff/pins.json names"

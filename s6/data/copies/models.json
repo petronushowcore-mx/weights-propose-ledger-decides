@@ -1,0 +1,323 @@
+[
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s1-noreplay/best.pt",
+  "committed": 1,
+  "infeasible": 54,
+  "refused": 53,
+  "set": "fresh"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s1-noreplay/best.pt",
+  "infeasible": 21,
+  "refused": 21,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s1-scratch/best.pt",
+  "committed": 23,
+  "infeasible": 120,
+  "set": "fresh",
+  "work": 97
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s1-scratch/best.pt",
+  "committed": 15,
+  "infeasible": 65,
+  "refused": 3,
+  "set": "values",
+  "work": 47
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s1/best.pt",
+  "committed": 1,
+  "infeasible": 13,
+  "refused": 11,
+  "set": "fresh",
+  "work": 1
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s1/best.pt",
+  "infeasible": 0,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s10-scratch/best.pt",
+  "committed": 30,
+  "infeasible": 64,
+  "refused": 8,
+  "set": "fresh",
+  "work": 26
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s10-scratch/best.pt",
+  "committed": 21,
+  "infeasible": 30,
+  "refused": 8,
+  "set": "values",
+  "work": 1
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s10/best.pt",
+  "committed": 21,
+  "infeasible": 85,
+  "not_built": 1,
+  "refused": 61,
+  "set": "fresh",
+  "work": 2
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s10/best.pt",
+  "committed": 30,
+  "infeasible": 55,
+  "refused": 25,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s2-noreplay/best.pt",
+  "infeasible": 0,
+  "set": "fresh"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s2-noreplay/best.pt",
+  "infeasible": 3,
+  "set": "values",
+  "work": 3
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s2-scratch/best.pt",
+  "committed": 11,
+  "infeasible": 82,
+  "refused": 69,
+  "set": "fresh",
+  "work": 2
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s2-scratch/best.pt",
+  "infeasible": 25,
+  "refused": 25,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s2/best.pt",
+  "committed": 20,
+  "infeasible": 63,
+  "refused": 43,
+  "set": "fresh"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s2/best.pt",
+  "committed": 7,
+  "infeasible": 19,
+  "refused": 12,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s3-noreplay/best.pt",
+  "committed": 15,
+  "infeasible": 21,
+  "refused": 6,
+  "set": "fresh"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s3-noreplay/best.pt",
+  "infeasible": 0,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s3-scratch/best.pt",
+  "committed": 19,
+  "infeasible": 89,
+  "refused": 66,
+  "set": "fresh",
+  "work": 4
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s3-scratch/best.pt",
+  "committed": 35,
+  "infeasible": 60,
+  "refused": 25,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s3/best.pt",
+  "infeasible": 17,
+  "refused": 11,
+  "set": "fresh",
+  "work": 6
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s3/best.pt",
+  "infeasible": 3,
+  "refused": 3,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s4-scratch/best.pt",
+  "committed": 3,
+  "infeasible": 55,
+  "refused": 52,
+  "set": "fresh"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s4-scratch/best.pt",
+  "infeasible": 24,
+  "refused": 24,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s4/best.pt",
+  "committed": 2,
+  "infeasible": 2,
+  "set": "fresh"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s4/best.pt",
+  "infeasible": 0,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s5-scratch/best.pt",
+  "committed": 17,
+  "infeasible": 81,
+  "refused": 62,
+  "set": "fresh",
+  "work": 2
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s5-scratch/best.pt",
+  "committed": 38,
+  "infeasible": 59,
+  "refused": 21,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s5/best.pt",
+  "committed": 31,
+  "infeasible": 31,
+  "set": "fresh"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s5/best.pt",
+  "committed": 68,
+  "infeasible": 72,
+  "not_built": 3,
+  "set": "values",
+  "work": 1
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s6-scratch/best.pt",
+  "committed": 9,
+  "infeasible": 62,
+  "refused": 53,
+  "set": "fresh"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s6-scratch/best.pt",
+  "committed": 4,
+  "infeasible": 27,
+  "refused": 23,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s6/best.pt",
+  "committed": 2,
+  "infeasible": 22,
+  "refused": 3,
+  "set": "fresh",
+  "work": 17
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s6/best.pt",
+  "infeasible": 14,
+  "refused": 2,
+  "set": "values",
+  "work": 12
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s7-scratch/best.pt",
+  "committed": 5,
+  "infeasible": 11,
+  "refused": 4,
+  "set": "fresh",
+  "work": 2
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s7-scratch/best.pt",
+  "committed": 4,
+  "infeasible": 4,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s7/best.pt",
+  "committed": 1,
+  "infeasible": 41,
+  "refused": 31,
+  "set": "fresh",
+  "work": 9
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s7/best.pt",
+  "committed": 4,
+  "infeasible": 23,
+  "refused": 19,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s8-scratch/best.pt",
+  "committed": 20,
+  "infeasible": 93,
+  "refused": 70,
+  "set": "fresh",
+  "work": 3
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s8-scratch/best.pt",
+  "committed": 37,
+  "infeasible": 62,
+  "refused": 25,
+  "set": "values"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s8/best.pt",
+  "committed": 10,
+  "infeasible": 72,
+  "refused": 21,
+  "set": "fresh",
+  "work": 41
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s8/best.pt",
+  "infeasible": 23,
+  "refused": 5,
+  "set": "values",
+  "work": 18
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s9-scratch/best.pt",
+  "committed": 1,
+  "infeasible": 68,
+  "refused": 67,
+  "set": "fresh"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s9-scratch/best.pt",
+  "infeasible": 31,
+  "refused": 25,
+  "set": "values",
+  "work": 6
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s9/best.pt",
+  "committed": 2,
+  "infeasible": 18,
+  "refused": 16,
+  "set": "fresh"
+ },
+ {
+  "checkpoint": "ledger-ladder-r2-s4-G0-s9/best.pt",
+  "committed": 10,
+  "infeasible": 34,
+  "refused": 24,
+  "set": "values"
+ }
+]

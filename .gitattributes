@@ -4,3 +4,4 @@
 *.gz binary
 *.sig binary
 *.ots binary
+*.csv -text

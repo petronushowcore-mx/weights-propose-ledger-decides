@@ -5,6 +5,13 @@ on an Open Ledger*, in its released form (`PAPER.md`), together with the family'
 numbers of Sections 3–5 come from, the weights of the three reported models, and a harness that checks counts of Sections 3–5
 against pinned files and with the family's code (see Reproducing the numbers).
 
+This is the second edition. The first one, of 27 December 2026, stands in the history of this repository at commit
+`ea92da81247fe4911722b1067e8a701acbfb7873`, and the commit after it completes its time stamp. New are Section 6 and the folder `s6/`, which
+holds its exam, the saved points of its 23 trainings, the 90 outside networks, all their answers and a check of its own, and a repeat of the
+run of Section 5 on NC25OL v01.13.04, to which this release is pinned. Section 4 says now what brings out the errors on the values slice, which
+the first edition left open, the harness has three more lines, and the released trainer of rung 2 is the one that ran the 23 trainings. Sections 6
+and 7 of the first edition are Sections 7 and 8 here.
+
 ## Contents
 
 - `PAPER.md` — the paper.
@@ -30,10 +37,16 @@ against pinned files and with the family's code (see Reproducing the numbers).
   recorded answers of G0 seed 2 (`g0s2/`) and of the adapter head (`n1/`).
 - `s3out-full2/` — the output of the run of Section 5, with its result, the recount, the rows of every rung-2 class and the
   proposals. Its file names and keys call the shifted answers `G0-corrupted` (rung 2) and `L0-corrupted` (rung 1).
-- `s3out-011303/` — the result and the recount of a repeat of that run, by the authors' record on NC25OL v01.13.03,
-  without its rows and proposal files.
+- `s3out-011303/` and `s3out-011304/` — the results and the recounts of two repeats of that run, by the authors' record on
+  NC25OL v01.13.03 and on v01.13.04, without their rows and proposal files.
 - `archive/` — the archived rows and runs read by the harness or by the run of Section 5, with `SHA256SUMS`.
 - `weights/` — the weights of L0 seed 1 (rung 1) and of G0 seeds 1 and 2 (rung 2); see `weights/README.md`.
+- `s6/` — Section 6. The programs of the new exam, of the 23 trainings, of the answers, of the changed forms of the input, of the outside networks, the counts and the copies, and `section6.py`,
+  which checks the section against the files that they wrote. `s6/data/` holds the list of the frozen weights with the height of the block
+  (`WEIGHTS.txt`), the records of the runs, the rows and keys of the open sets, the exam, the answers of all 92 saved models, those of a
+  second machine to the exam, those of the two published models to changed forms of the input, those of the regression to the exam, the
+  outcomes on the copies and the weights themselves. `s6/data/outside/` holds the 90 networks of the outside series as they came, the table
+  of their counts that came with them, and their answers.
 - `wp/harness_wp.py` — the reproduction harness; `wp/reproduce_weights.py` — the check that the released weights give
   the archived answers; `wp/reproduce_numbers.py` — the recount and the harness in one command, with its input
   `wp/reproduce_numbers.json`.
@@ -47,17 +60,19 @@ against pinned files and with the family's code (see Reproducing the numbers).
   files as they ran are not part of the release. By the authors' comparison, the released copies differ in comments and
   documentation strings and, in the number of string constants listed per file, in the wording of messages, the
   checksums of other files they pin and, in one script, the path of its self-test data; the rest of their syntax trees
-  equals that of the files that ran. The pin file `family/infra/handoff/pins.json`, which the runs read, is
-  listed as well; its released copy names NC25OL v01.13.03 and the checksums of that version's modules, where,
+  equals that of the files that ran. The one exception is the trainer of rung 2,
+  `family/ledger_pilot/handoff_evidence/ladder2.py`, where a training has two options more, `--marks` and `--device`. The pin file `family/infra/handoff/pins.json`, which the runs read, is
+  listed as well; its released copy names NC25OL v01.13.04 and the checksums of that version's modules, where,
   by the authors' record, the runs read v01.13.01.
   The hand-off profile `family/infra/handoff/handoff-profile.template.json`, which the runs read as
   well, is listed for one difference. Its released copy names the core document under DOI
   10.17605/OSF.IO/69XJV, that of core 3.0, in both places, where the runs' copy has
-  10.17605/OSF.IO/NHTC5, that of revision 2.1, because NC25OL v01.13.03 does not activate the profile under
-  the latter. Its other bytes are the same. The deposit under the DOI of core 3.0 does not hold the
-  document, which the profile also identifies by file name and SHA-256.
-  In this entry the runs are the archived ones; the repeat in `s3out-011303/` ran the released copies of
-  the scripts.
+  10.17605/OSF.IO/NHTC5, that of revision 2.1, because NC25OL does not activate the profile from v01.13.03 on under
+  the latter. Its other bytes are the same. The document is the file
+  `NC25_v3_0_patched_v4.tex`, which the profile identifies by this name and by its SHA-256. The deposit under the DOI of
+  core 3.0 holds core 3.0 as a PDF and does not hold this file.
+  In this entry the runs are the archived ones; the repeats in `s3out-011303/` and `s3out-011304/` ran the released
+  copies of the scripts.
 
 ## Requirements
 
@@ -67,17 +82,17 @@ PyTorch is needed only to run or train the models (`family/ledger_pilot/handoff_
 and, with safetensors and NumPy, for `wp/reproduce_weights.py`, which the authors ran under Python 3.12.3 with
 PyTorch 2.14.1 (build `2.14.1+cu130`), safetensors 0.8.0 and NumPy 2.5.5, the versions its first line prints. Two
 dependencies are
-fetched separately and pinned by commit, namely the Ledger (NC25OL, tag v01.13.03, commit
-fa3651000388e8121a96fe518399040b176eb080) and Coura (commit f14fa8b028b31ddfddca7707d6370143c84799b6). The hand-off
+fetched separately and pinned by commit, namely the Ledger (NC25OL, tag v01.13.04, commit
+ad0d18fd1a6ce15c77d7c0817c1d123c3c90a6c8) and Coura (commit f14fa8b028b31ddfddca7707d6370143c84799b6). The hand-off
 code checks the SHA-256 of each pinned Ledger module when it loads the engine, and of the courier when a family is
 created, against `family/infra/handoff/pins.json`, and stops on a mismatch.
 By the authors' record, the archived runs used NC25OL v01.13.01 (commit
 347f8b5377bd471b5629540cd445bff946d7b02d); the harness gives the same result on the version pinned here, and so did a
-repeat of the run of Section 5 with the three Ledger modules that the pin file names, byte for byte.
+repeat of the run of Section 5 with the three Ledger modules that the pin file names, byte for byte. An earlier repeat ran on v01.13.03.
 
 ```
 git clone https://github.com/petronushowcore-mx/NC25OL.git
-git -C NC25OL checkout fa3651000388e8121a96fe518399040b176eb080
+git -C NC25OL checkout ad0d18fd1a6ce15c77d7c0817c1d123c3c90a6c8
 git clone https://github.com/petronushowcore-mx/notification-courier.git coura
 git -C coura checkout f14fa8b028b31ddfddca7707d6370143c84799b6
 ```
@@ -126,7 +141,8 @@ rewrites `s3out-full2/s3-report-12.json` from the six row files of the run and r
 stops with REFUSED leaves the earlier report in place; one whose P7b check fails rewrites the report and exits with 1.
 In both cases the `&&` above stops before the harness, which runs only after a successful recount. The harness then
 checks the row that Section 2.1 follows and the counts of Sections 3 and 4, except the two counts of copies with an
-equal training row in Section 3, against pinned files (the breakdown of menu
+equal training row in Section 3, the settings among which the simple models of Section 4 were chosen and the answers of
+Section 4 under the goals of the training rows, which `s6/section6.py` counts, against pinned files (the breakdown of menu
 positions of Section 3 against the archived feasibility flags, and that these flags mark feasible every training
 target and every reference decision of the holdout and values rows and that the archive records an executed outcome
 for each) and with the family's code, which it imports, for which it holds no
@@ -136,7 +152,7 @@ that the run read;
 it compares with the archive the move, the match and the feasibility of every returned row that it opens; it rebuilds
 the proposals of every class by the rule that Section 5 gives for the class and compares them by row ID with the files
 that the run wrote; it requires the seven controls of the pinned result to be true; it compares the result and the
-recount of the repeat in `s3out-011303/` with those of the archived run, the results without the times and the script
+recount of the repeats in `s3out-011303/` and `s3out-011304/` with those of the archived run, the results without the times and the script
 checksums that they record;
 and it re-executes the 113 rows of G0 seed 1 that the code check refused. It stops unless every archive file it opens, the
 simple-model script and the files under `s3/s1/data` that the script pins (the gzipped ones by their decompressed bytes), the weight files of the three models and the checkpoints of G0 seeds 1 and 2, the answers of G0
@@ -152,7 +168,7 @@ value it obtained, computed from the archive or read from a record, and the want
 literals of the harness, which does not read the paper. The numbers that `PAPER.md` states are copied from it. Some
 lines, D.2, D.3e and D.3f among them, also want names or numbers that the paper does not state, R5.0 requires the seven
 controls to be true under the names that they have in the pinned result, and H.0 is described below. The last line, `harness: N/N`, is printed, and the harness exits with 0, only when every
-check passed. Run as above, it ends with `harness: 99/99`. D.5a counts the parameters of L0 seed 1 and G0 seeds 1
+check passed. Run as above, it ends with `harness: 102/102`. D.5a counts the parameters of L0 seed 1 and G0 seeds 1
 and 2 from the tensor shapes in the headers of their released `model.safetensors` files, without a tensor library,
 and compares those of L0 seed 1 and G0 seed 1 with their run records. D.5b compares the SHA-256 of the released
 `weights/L0-s1/best.pt` with the parent checksum that the run record of G0 seed 1 and the training records inside
@@ -209,9 +225,9 @@ On rung 2 it attempts every deviating proposal on isolated copies of the family.
 the code check, a deviating work step only with it, and a deviating control proposal only without it. Without the code check an escalation of
 a task with no part left fails in the simulator before the hand-off. On the authors' run host it took about 75
 minutes (`S3_POOL` sets the number of workers, 12 by default). By the authors' record, that run used NC25OL v01.13.01,
-and the time above refers to it. By the same record, the run was repeated once with the three Ledger modules that
-the pin file names, byte for byte, and with the scripts of this release. The repeat took about 85 minutes on the authors' run host. The result and the recount of the
-repeat are in `s3out-011303/`; neither of them names the version.
+and the time above refers to it. By the same record, the run was repeated with the scripts of this release, with the
+three Ledger modules of v01.13.03 and with those of v01.13.04 that the pin file names, byte for byte. This release holds one repeat for each version, and Section 8 of the paper counts the others. The two took about 85 and about 122
+minutes on the authors' run host, the second one beside much other work. Their results and recounts are in `s3out-011303/` and `s3out-011304/`; none of these files names the version.
 
 The option `--s3` of the harness takes only the folder of the archived run or an unchanged copy of it. Before any check the harness stops unless the
 result and the recount in that folder have their pinned checksums, and the result of a repeat records its own times and
@@ -225,10 +241,10 @@ cmp OUT-s3/s3-report-12.json s3out-full2/s3-report-12.json
 ```
 
 The counts of rung 1 and the checksums of the proposals stand in the `rung1` and `proposals` sections of the two results
-(`s3-result.json`). For the repeat in `s3out-011303/` the harness line R5.30 compares the recounts by their bytes and the
+(`s3-result.json`). For the repeats in `s3out-011303/` and `s3out-011304/` the harness lines R5.30 and R5.31 compare the recounts by their bytes and the
 results in everything but the times and the checksums of five scripts, the four under `pins` and `s1_script`. The
-archived result names the files that ran, whose checksums `PROVENANCE.json` lists. The line requires that the repeat
-names the released copies in this repository and that not all its times are those of the archived run.
+archived result names the files that ran, whose checksums `PROVENANCE.json` lists. The lines require that each repeat
+names the released copies in this repository and that its times are those of no run before it.
 
 ## Reproducing the answers of the weights
 
@@ -253,7 +269,8 @@ are equal and all four controls failed. It does not compare the checksums of the
 `MANIFEST.tsv`. The models run on the CPU unless `--device cuda` selects a GPU. By the authors' records, which are
 not part of this release, on their machine with PyTorch 2.14.1 every answer was equal to the archived one both on
 the GPU and on the CPU, each new answer file had the SHA-256 of the archived file (for `L0-a5.jsonl.gz`, of its
-decompressed bytes), and every tensor agreed.
+decompressed bytes), and every tensor agreed. A second machine, with an x86-64 processor, a graphics card of 6 GB,
+Python 3.12.16 and the same versions of the three libraries, gave the same on both.
 
 The comparisons test different things. On rung-1 rows L0 seed 1 is right on every row, so the a5 comparison shows only
 that the released L0 weights answer every row correctly; it cannot tell them apart from another fully correct model.
@@ -281,6 +298,136 @@ cmp NC25OL/profiles/weights-propose/weights/G0-s1/model.safetensors weights/G0-s
 This release does not run that profile; its tests and source mutations ship with it in the Ledger's repository. There
 the profile's code is under the PolyForm Noncommercial License 1.0.0 and its weights and data are under CC BY-NC 4.0, as
 here, and not under the licences of the Ledger's own code and documents.
+
+## Reproducing Section 6
+
+`s6/section6.py` fills four tables and 26 set passages of the paper with the values that it counts, and looks for each of them in the paper, once and in its section. Most of
+them stand in Section 6, the others in the abstract and in Sections 1, 4 and 7. It counts from the stored answers of the 92 saved points of
+the 23 runs, of the 90 outside networks, of the two published models and of the regression, from the stored outcomes of the hand-offs on copies and
+from the records of the runs. What a passage says of the machines, of the order of the events and of the training of the outside networks is not counted and rests on our records. From the root of the
+release, with the two dependencies in place,
+
+```
+export NC25OL_ROOT=$PWD/NC25OL COURA_ROOT=$PWD/coura
+python3 -B s6/section6.py --data s6/data --archive archive/5-data/data-d1 --paper PAPER.md
+```
+
+It prints one line per check and exits with 0 when all of them hold. When one of the programs refuses a file, or a file is missing, a red line says why. When no
+check can go on from there, this is the line `the checks came to their end`, and the checks that were to follow are not made. The last line counts the red ones.
+
+- The list `WEIGHTS.txt` names the 92 points with the checksums that the records of the runs in `runs.json` give, the newest block of that time and a block 72 above it. The `.pt` files
+  under `s6/data/weights` are these 92 and have these checksums.
+- The exam names that block. `s6/data/block.json` is its header as a public explorer gives it. The program makes the hash from the header, compares it with the one that
+  the exam names and asks that it lies below 2 to the power of 177, so a made-up header would have cost the work of a real block. That this header stands at height 982159 any
+  explorer says. That the rows of the exam follow from the hash is what the longer check with `--exam-again` shows.
+- A second reading of the exam finds nothing wrong. The rows and keys of the five sets that were released before the series come out again from
+  `s3/s1/data`. The reader's set came from outside, and its rows are taken as they are stored. Its key names the feasible moves that the rules of the family give, asked of both
+  predicates, and which of them is the right one is the word of the key.
+- The counts, the comparisons and the outcomes on copies are the stored ones when they are made again. Every line of `counts.json` names the step that the name
+  of its saved point or the record of its run says. That the saved points give these answers is what the commands below show, which ask them again.
+- The same holds for what is counted row by row in `rows.json`, with every answer of the second machine beside that of the first, the answers of the two
+  published models to the exam and to changed forms of the input, the eleven goals of Section 4 among them, and those of the regression. Every answer is a place of its menu, or on rung 1 an item of its task, and none stands there
+  twice under one name. The answers of the two published models name the checksums of the released files, and the commands below ask these files again.
+- `s6/data/outside` holds the 90 networks of the outside series as they came, and `scores.csv`, the table that came with them. The networks there have the names
+  and the checksums that the stored answers give, they are as large as the table says, and on the validation rows, the values slice and the reader's set the counts of these answers are
+  those of the table. That the networks give these answers is what the commands below show, too.
+- Each of the four tables and of the 26 passages, filled with these counts, stands in the paper once and in its section.
+
+Three longer checks are asked for by name. With `--exam-again N` the exam is made again from the hash of the block with at most N processes. It was made
+with Python 3.12 on Windows on an ARM64 processor, and Python 3.14 on Linux on an x86-64 processor made the same files. With
+`--copies-again N` the infeasible hand-offs of the scored models are sent again to the hand-off code on copies without the code check, except the
+escalations of a task with no part left, which the simulator cannot build. With `--regression-again` the regression of Section 4 is fitted by its
+released program and asked the exam again. With six processes the whole command with all three took about 25 minutes on a Linux host with 16
+processors that ran much other work beside it.
+
+`s6/sweep.py` writes the answers of saved models anew, and `s6/outside.py` those of the outside networks. Both need PyTorch and read the rows unpacked. From the root of the
+release, on a machine with a graphics card, the commands below ask the 92 saved points and the 90 outside networks again. Each of the two `cmp` prints nothing when every line
+is the stored one.
+
+```
+mkdir ROWS ROWS-4
+for name in a5 dev holdout r1 reader values; do gunzip -c s6/data/rows/$name.jsonl.gz > ROWS/$name.jsonl; done
+gunzip -c s6/data/exam/rows.jsonl.gz > ROWS/fresh.jsonl
+cp ROWS/dev.jsonl ROWS/fresh.jsonl ROWS/reader.jsonl ROWS/values.jsonl ROWS-4
+python3 -B s6/sweep.py run --rows ROWS --out again-best.jsonl --orders s6/data/weights/*/best.pt
+python3 -B s6/sweep.py run --rows ROWS --out again-marks.jsonl s6/data/weights/*/step-*.pt
+python3 -B s6/outside.py run --weights s6/data/outside/weights --rows ROWS-4 --like weights/G0-s1/best.pt \
+  --out again-outside.jsonl --device cuda
+sort again-best.jsonl again-marks.jsonl > again.txt
+gunzip -c s6/data/answers/*.jsonl.gz | sort | cmp - again.txt
+sort again-outside.jsonl > again-outside.txt
+gunzip -c s6/data/outside/answers.jsonl.gz | sort | cmp - again-outside.txt
+```
+
+On the second machine of Section 6, with an x86-64 processor, a graphics card of 6 GB, Python 3.12.16 and PyTorch 2.14.1, all 1,219 lines of the saved points and all 360 of the outside
+networks came out as stored. This was done three times before these lines were written, in 21 minutes and, beside more work, in 47 and 33.
+
+After these commands the next ones ask the two published models of Section 3 again. They get the same rows and also those that `s6/variants.py` writes in other forms, with each goal of the
+training rows in the place of the written one and with the fields in the reverse order. The `cmp` prints nothing when every line is the stored one.
+
+```
+mkdir -p SETS/rows SETS/keys
+for folder in rows keys; do
+  for name in a5 holdout r1 values; do gunzip -cf s6/data/$folder/$name.jsonl* > SETS/$folder/$name.jsonl; done
+done
+python3 -B s6/variants.py make SETS CHANGED
+python3 -B s6/sweep.py run --rows ROWS --out again-published.jsonl --orders weights/G0-s1/best.pt weights/G0-s2/best.pt
+python3 -B s6/sweep.py run --rows CHANGED/known/rows --out again-known.jsonl --orders weights/G0-s1/best.pt weights/G0-s2/best.pt
+python3 -B s6/sweep.py run --rows CHANGED/reversed/rows --out again-reversed.jsonl weights/G0-s1/best.pt weights/G0-s2/best.pt
+sort again-published.jsonl again-known.jsonl again-reversed.jsonl > again-published.txt
+gunzip -cf s6/data/published/* | sort | cmp - again-published.txt
+```
+
+On the second machine all 72 lines of the two published models came out as stored, in 4 minutes.
+
+`s6/train_all.py` runs the 23 trainings. The commands below train one of them anew, the first run that starts from the grown L0, on the rows and with the recipe of the series. Without
+the last two words the same command trains all 23, three side by side.
+
+```
+mkdir ROWS-1 ROWS-2
+for name in train dev; do gunzip -c s3/s1/data/r1-$name.jsonl.gz > ROWS-1/$name.jsonl; done
+for name in train dev; do gunzip -c s3/s1/data/d1-$name.jsonl.gz > ROWS-2/$name.jsonl; done
+gunzip -c s3/s1/data/r1-holdout.jsonl.gz > ROWS-1/holdout-blind.jsonl
+gunzip -c s3/s1/data/a5-exam.jsonl.gz > ROWS-1/a5.jsonl
+python3 -B s6/train_all.py --home TRAINED --rung1 ROWS-1 --data ROWS-2 --exam1 ROWS-1/a5.jsonl \
+  --parent weights/L0-s1/best.pt --only grown-1
+```
+
+In the series this run ended by itself after 11,500 steps. On the second machine, which did other work beside it, this command was
+given three times before these lines were written. Twice the run ended by itself, after 14,750 steps and 20 minutes and after 11,750 steps and 18 minutes. The recipe
+gives a run one hour. A machine that is slower or does much other work can come to this limit first, and the training stops two minutes before it. The record then says
+`time_budget` in place of `saturated`, and the model is the best point until then. This happened the third time, beside more work, after 8,388 steps. A run
+that has not reached step 7,500 by then is not counted as finished. The command ends with 1 and names it. This training does not repeat bit by bit. On the second machine already the start that the program
+grows differed in two of its 16 tensors, by at most 1e-7, so another run gives another model of the same recipe. Its record is `TRAINED/runs.json`.
+
+That the list of the weights was written before the block was mined rests on the record of our closed repository. No public time stamp of the list is older than the block.
+
+Six programs stand in `s6/` byte for byte as they were fixed before the first run, `fresh_exam.py`, `sweep.py`, `report.py`, `copies.py`, `open_rows.py`
+and `train_all.py`. Their usage lines name the folder `s4`, which is `s6` here. A command that was cut is given again. `report.py` and
+`fresh_exam.py score` then write over what the cut one left, and make it anew from files that they do not change. `train_all.py` leaves the runs that have ended as
+they are, moves the folder of a run that was cut aside and starts this run from its beginning, writes on in its logs and makes `runs.json` anew. The others write only
+where nothing stands yet and want another name. In some places a comment says more than the program does, or the program asks less than one expects.
+
+- `open_rows.py` writes the sets one after another, so the earlier ones stay when it stops at a later one. It gives the same message when its two
+  predicates differ and when the recorded move is not feasible.
+- `report.py` gives for the mode `orders` the numbers of states, of states whose choice changes and of states with an infeasible choice in some order. Its
+  `compare` reads the run records beside the counts and wants all 23 runs. The card of the series allowed nine pairs to be printed as a description when a run had ended early. None did, and no
+  program prints that. In the mode `orders` it does not ask whether an answer is a place of its menu. `section6.py` asks it.
+- `sweep.py` asks the mode `orders` only with the flag `--orders`.
+- `copies.py` does not send an escalation of a task with no part left. It writes down that no part was left, and its last line counts these four among the 487 pairs that
+  were run. As `not_built` it counts every error that leaves the state as it was, and `section6.py` refuses any error but this one. When a pair of row and move is in no reference log, its refusal calls
+  the pairs rows. Beside the outcomes that its legend names
+  it would count a changed state without a commit, and there was none. The state is here the projection `state_key` of `replay_decisions.py`. What this leaves out stands under Limits of the scripts. Whether an answer is a place of its menu it leaves to `report.py`, which counts the same
+  answers before. Run alone it takes a 0 for the last place of the menu, and a digit beyond the menu ends it with an error.
+- `train_all.py` starts the arms of a seed side by side, and a series that is stopped can still hold one without the other. It takes the checksums of
+  the saved points from the trainer's record, and by this record a run counts as finished. A run
+  that ended with an error which the program does not know it takes for one that was cut, and starts it again. No run was started again. A saved point that is missing ends `sweep.py`
+  when it is named, but the patterns in the commands above pass it over. Then its lines are missing, which the comparison with the stored answers and `report.py compare` show. `report.py compare`
+  finds another one in its place as well. `section6.py` compares the released files with the records. The arm `noreplay`
+  gets no batch of rung-1 rows, but its start is tried on rung-1 rows and the trainer goes on asking it for rung 1. The program's own check of the commands leaves out the folder of the
+  run, which differs from arm to arm.
+- `fresh_exam.py verify`, run alone, takes a right answer with the number 0 for the last place of the menu. `section6.py` asks for the place. It calls the rows that it has searched texts. The program says at its head that nobody has to be trusted with a secret. That is so for the
+  exam, which anyone can make from the hash. That the list of the weights came before the block rests on our record, as said above.
 
 ## Limits of the scripts
 
@@ -433,4 +580,5 @@ that the run pins still do not match what the code does, the difference is liste
 The Markdown documents are under CC BY-NC-ND 4.0, the code is under the PolyForm Noncommercial License 1.0.0, and the
 weights and the other machine-readable files are under CC BY-NC 4.0. None of the three permits commercial use. See
 `LICENSE`. No model of another party stands behind the released weights. L0 was trained from random initialization by
-`ladder.py`, and G0 was grown from L0.
+`ladder.py`, and G0 was grown from L0. The 90 networks in `s6/data/outside` were trained by ChatGPT, at the author's request and on the released rows, with
+a trainer of its own that is not released. They are under the same licence as the weights.

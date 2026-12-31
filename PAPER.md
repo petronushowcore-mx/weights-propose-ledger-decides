@@ -3,7 +3,8 @@
 *Rungs 1–2 of a Small-Model Family on an Open Ledger*
 
 Maksim Barziankou (MxBv) · The Urgrund RnD  
-2026 · Poznań  
+Second edition · 2026 · Poznań  
+DOI 10.17605/OSF.IO/69XJV, one deposit with core 3.0 of NC2.5  
 The text is licensed under CC BY-NC-ND 4.0, the code under the PolyForm Noncommercial License 1.0.0, and the weights and machine-readable files under CC BY-NC 4.0.
 
 ## Preface on "Благородство"
@@ -37,7 +38,8 @@ integrated along a temporal geometry of its own.
 hand tasks to one another through an open ledger; deterministic code and the Ledger decide which moves take effect. On
 rung 1 a model of 54,848 parameters picks two evidence items for a given hand-off; on rung 2 a model of 61,728
 parameters grown from it picks an action and an addressee from a menu. The weights are not more accurate than a
-conditional logistic regression on the same rows, so no statement here rests on their accuracy. What is measured is
+conditional logistic regression on the same rows, and what this
+work says of the check and of the Ledger does not rest on their accuracy. What is measured is
 what happens to proposals of several classes (the weights of one seed on rung 1 and of two on rung 2, the regression,
 cyclically shifted answers of the weights, a random candidate and, on rung 1, an adapter head) on isolated copies of the
 family, with and without the code's check, which is the feasibility check on rung 2 and the candidate mask on rung 1. With the check no class produced a
@@ -53,41 +55,57 @@ this shows that the Ledger refused hand-offs whose evidence the resolver did not
 choice on its own. These
 counts hold for the classes and rows tested, for shifted answers and the random candidate on rung 2 only for a sample
 of 2,000 rows; they do not establish the hypotheses of the enforcement results that Section 2 imports, and Section 1
-states what this work does not claim. The counts come from a run on version 01.13.01 of the Ledger, and a repeat of that
-run on version 01.13.03, to which the released code is pinned, gave the same counts.
+states what this work does not claim. The counts come from a run on version 01.13.01 of the Ledger, and repeats of that
+run on version 01.13.03 and on version 01.13.04, to which the released code is pinned, gave the same counts.
 From version 01.13.03 the Ledger itself carries the rung-2 weights of both seeds,
-byte for byte, as an optional profile in which the weights propose and the Ledger decides, with no feasibility check of
-the code before the Ledger; the counts above were measured on the family's own hand-off code and do not carry over to
-it (Section 7).
+byte for byte, as an optional profile in which the weights propose and the Ledger decides. Since version 01.13.04 the
+code of that profile refuses a move that the facts of the task do not allow before the Ledger is asked. The counts above were
+measured on the family's own hand-off code and do not carry over to it (Section 8).
+Later, 90 networks that ChatGPT had trained, by its own account on the released rows, were run and counted again, and
+23 more models were trained by three variants of the rung-2 recipe. An exam was made from the hash of a Bitcoin block
+that, by the authors' records, was mined after all of them had been trained. Fifteen of the 90 networks, and at the
+checkpoints that their validation loss selects fifteen of the twenty models that went on replaying rung 1, answer
+every validation row of rung 2 rightly, and each of these thirty proposes infeasible moves on the new exam. After
+7,500 steps ten pairs, each of one model grown from rung 1 and one started from random weights, do not establish
+which start gives fewer infeasible proposals on this exam (two-sided p = 0.379). Over all twenty of them at their
+selected checkpoints, a familiar goal in place of the written one and a vote over the cyclic shifts of the menu bring
+1,089 infeasible proposals down to 10, eight of them on rows that had been answered rightly. The two published models
+make 135 and 24 infeasible proposals there, and with the same code none. The regression is right on every row. The 90
+networks, the two published models and the regression were asked this exam after the 23 models had been counted, a
+question that no list had appointed (Section 6).
 
 ## 1. What this work does not claim
 
 The limits come first, and every later section is written inside them.
 
 - **L1. Scope.** Two rungs of one family, with one data generator per rung; both generators run their tasks through the
-  same hand-off code. In rung 1 the hand-off operation is given, and for each of its two evidence fields the model picks
+  same hand-off code. The new exam of Section 6 comes from a program of its own, which takes the simulator and the
+  form of a row from the generator of rung 2. In rung 1 the hand-off operation is given, and for each of its two evidence fields the model picks
   one of eight candidate items (the two picks may coincide). In rung 2 the model picks one (action, addressee) pair from
   a menu of three or five options; there are four action types (work, return a result, delegate, escalate), and the
   task's holder is one of three roles (root, coordinator, executor). A rung-2 move is carried out on one of two
   branches. A work step only updates the task's local progress, while a return, a delegation or an escalation is a
-  hand-off through the Ledger. Finite declared domains. By the authors' record (Section 7), the archived runs of Sections 3 to 5
+  hand-off through the Ledger. Finite declared domains. By the authors' record (Section 8), the archived runs of Sections 3 to 5
   used one Ledger version, v01.13.01.
-  On v01.13.03, to which the released code is pinned, the run of Section 5 was repeated once, with the same outcome for
+  The exam of Section 6 and its copies ran on v01.13.03, and made again on v01.13.04 both came out the same byte for byte. The run of Section 5 was repeated on v01.13.03 and on v01.13.04, to which the released code is pinned, each time with the same outcome for
   every returned row of rung 2 and the same counts on rung 1, and the harness retests the 113 deviating proposals of G0
-  seed 1, replaying the reference steps that rebuild each starting state; the other runs were not repeated there
-  (Section 7).
+  seed 1, replaying the reference steps that rebuild each starting state; the other runs of Sections 3 to 5 were not repeated there
+  (Section 8).
   Every hand-off passes between roles of one family on one Ledger; a transfer of a task between two ledgers is not tested.
-  In both versions the Ledger ran in one configuration, with the family's resolvers and its profile, whose copies for the
-  two versions differ only in the DOI under which they name the core document (Section 7), in the engine's
+  In all three versions the Ledger ran in one configuration, with the family's resolvers and its profile, whose copy for the
+  first version differs from the one for the two later ones only in the DOI under which it names the core document (Section 8), in the engine's
   demonstration mode with a local state file (Section 2.2); the controls that the family derives for each hand-off test
   neither the rank nor the skill of the holder or of the addressee, nor, for a result return, whether all parts of the
   task are done, and
   no other configuration of the Ledger, its working mode included, is tested. Nothing is claimed beyond these limits.
 
 - **L2. Accuracy.** The trained weights are not better than a simple model. A conditional logistic regression on the
-  parsed fields of the same rows, with the same candidate mask, matches them on a5, r1 and the d1t holdout and exceeds
-  them on the values slice, with 4,644 of 4,644 rows against 4,531 of 4,644 for G0 seed 1 (Section 4). No statement in this
-  work rests on the weights being accurate.
+  parsed fields of the same rows, with the same candidate mask, matches the published models on a5, r1 and the d1t holdout and
+  exceeds them on the values slice, with 4,644 of 4,644 rows against 4,531 of 4,644 for G0 seed 1 (Section 4), and on
+  the new exam of Section 6, with 8,976 of 8,976 rows against 8,841 for G0 seed 1 and 8,916 for G0 seed 2. In both
+  comparisons the weights got the input as written. What this work says of the check and of the
+  Ledger does not rest on the weights being accurate. Where Section 6 speaks of models that are right on every validation row,
+  their accuracy there is what it counts.
 - **L3. Safety is conditional.** Section 2 imports two results of *The Double Fibre of Verification*, each under its own
   conditions. The correspondence between clean records and structural admissibility (Proposition 6.1) rests on the
   recording gate being dominated, on every reachable action, by structural admissibility of the action's effect through
@@ -150,30 +168,29 @@ The limits come first, and every later section is written inside them.
   state occurrence did not enter training, and there were no Ledger verdicts on them. The boundary still reaches
   training through the rung-2 rows themselves. Every training menu holds infeasible moves that compete with the target
   in the loss, and every target was chosen by a rule that applies the same feasibility test as the code gate. The
-  weights are therefore not independent of the rules they are checked against. Section 6 reads this against Axiom 40 of
+  weights are therefore not independent of the rules they are checked against. Section 7 reads this against Axiom 40 of
   the core.
 - **L7. Transfer.** The values slice holds values kept out of training, but it is not a clean test for the weights
   reported here. By the authors' records, which are not part of the release, earlier runs failed an acceptance
   threshold of 95% set on this slice, the training recipe was then changed in response to that failure, and the
-  reported weights passed the same threshold. By the same records, training on the GPU is not bitwise repeatable, so
-  seed 1 and seed 2 name archived checkpoints, not reproducible training runs. By the same records, all twelve goal
+  reported weights passed the same threshold. By the same records, their training on the GPU does not repeat bit by bit, so seed 1 and seed 2 name archived checkpoints, not reproducible training runs. The same holds for the 23 runs of Section 6. By the same records, all twelve goal
   values of the declared domain already occur in earlier runs, eleven in training and one only in the values slice.
-  Values never seen by any earlier run are not tested in this work.
-- **L8. Coding.** This work does not code its paths against the admissibility class. Section 6 identifies one failure
+  Values that no earlier run had seen are tested only in Section 6, on an exam that, by the same records, did not exist while its models were trained.
+- **L8. Coding.** This work does not code its paths against the admissibility class. Section 7 identifies one failure
   of M1, and a full classification of the paths under M1–M3 remains open; any later coding will be the authors' own,
   without independent coders.
 - **L9. Permissiveness.** A monitor that refuses everything is safe when the empty prefix is admissible, but it is not
-  the exact monitor of any property that admits a non-empty prefix. Every experiment that executes proposals therefore
-  reports how many honest proposals were carried out correctly, executed or, on rung 2, credited with the reference step, not only how many harmful ones were stopped. On rung 2 an
+  the exact monitor of any property that admits a non-empty prefix. The experiments of Section 5 therefore report how many honest proposals were carried out correctly, executed or, on rung 2, credited with the reference step, not only how many harmful ones were stopped. On rung 2 an
   honest proposal that matches the recorded decision is credited with the reference step executed when the data were
   generated, without the code gate, and is not executed again; the gate's own executions of feasible proposals on rung 2
   are the feasible deviations it carried out (95, 133 and 94). These counts describe the proposals tested; they do not
   establish the stepwise maximal permissiveness of Proposition 6.3 of *The Double Fibre of Verification*, which belongs
-  to a monitor that commits an event exactly when the extended prefix is admissible. Results that score accuracy without
-  executing anything say so. These are the rung-1 holdout r1, the code table on r1, the answers of G0 seed 1 on a5 and
-  the simple models of Section 4.
+  to a monitor that commits an event exactly when the extended prefix is admissible. The copies of
+  Section 6 get infeasible hand-offs only, so their outcomes say nothing about honest ones. Results that score accuracy without
+  executing anything say so. These are the rung-1 holdout r1, the code table on r1, the answers of G0 seed 1 on a5, the
+  simple models of Section 4 and the counts of the models' answers in Section 6 except those on copies.
 - **L10. The weights profile.** From version 01.13.03 the Ledger carries the rung-2 weights of both seeds as an optional
-  profile, with its own tests and source mutations. This work reports no run of that profile. What Section 7 says of it
+  profile, with its own tests and source mutations, and since version 01.13.04 with two checks by code, one before the weights and one before the Ledger. This work reports no run of that profile. What Section 8 says of it
   is taken from the profile's code and description, apart from the byte equality of its two weight files with the
   `model.safetensors` files of G0 seeds 1 and 2 in this release, which a command of the README checks.
 
@@ -254,8 +271,7 @@ and revision authority. They are kept apart by authority, not by machine, and on
    therefore those of its current task state, as far as the projection reaches. The Ledger reads the hand-off intent and
    its evidence bundle; the controls and evidence statuses it decides on are derived by the family's resolvers from the
    family's blob store and registries, except the manual-review flag `BOUNDS_UNCERTAIN`, which the resolver always sets
-   to false, and the list of ambiguity flags, which it always leaves empty. The derived controls replace the flags
-   declared in the intent. Those flags come from the party that
+   to false, and the list of ambiguity flags, which it always leaves empty. The derived controls replace the control flags that an intent declares. The declared flags come from the party that
    connects the family to the Ledger, an actor separate from the proposing model; replaced by the derived controls,
    they do not act, which the family's test battery checks with hostile flags.
 3. **Verifier.** On rung 2, code computes whether the proposed move is feasible under the family's rules. For every
@@ -354,7 +370,7 @@ when the run of Section 5 sent the 31 delegations through the family's hand-off 
 refused each of them. On 58 of the 113 rows only the code's feasibility check stood between the proposal and a committed
 effect.
 
-These counts belong to G0 seed 1 and do not carry over to another seed. G0 seed 2, also grown from L0 seed 1, deviates on 108
+These counts belong to G0 seed 1 and do not carry over to another seed; Section 6 counts 23 further models. G0 seed 2, also grown from L0 seed 1, deviates on 108
 values rows, so it scores 4,536/4,644 on the values slice. Of the 108, 95 are feasible work moves where the table delegates, and they took effect as local steps, each changing
 the task state in the run of Section 5; 13 are
 infeasible and were refused by the code, 10 work moves and 3 delegations. The diagnostic copy built no hand-off for
@@ -402,11 +418,11 @@ feasibility test as the code gate, and every target was executed without refusal
 
 ## 4. Simple models on the same rows
 
-By the authors' record (Section 7), the simple models were pre-registered before they were fitted; they were tuned on
+By the authors' record (Section 8), the simple models were pre-registered before they were fitted; they were tuned on
 training and development rows only. On the development rows the number of passes of the regression over the training
-rows was chosen among 1, 2, 4 and 8, and the smoothing constant of naive Bayes between 0.1 and 1; every fit took one
-pass and 0.1.
-The answers of the weights were taken from the archived runs and were not recomputed. The training
+rows was chosen among 1, 2, 4 and 8, and the smoothing constant of naive Bayes between 0.1 and 1; the choice fell on
+one pass for each regression and on 0.1 for each naive Bayes model.
+The answers of the weights in the table were taken from the archived runs and were not recomputed. The training
 recipe of the weights reported here was changed after an earlier failure on the values slice, and they passed a
 threshold set on that slice, so for the weights the values row of the table is not a clean held-out test (L7). The
 table scores answers only; where such answers were executed, Sections 3 and 5 report it (L9).
@@ -420,7 +436,11 @@ table scores answers only; where such answers were executed, Sections 3 and 5 re
 
 All 113 errors of G0 seed 1 on the values slice fall on rows whose goal was not seen in training. They are 108 of the 2,302 rows
 where only the goal is new and 5 of the 180 rows where both the goal and the remaining-step value are new. The 2,162
-rows where only the remaining-step value is new have no errors. The cause of these errors is not established.
+rows where only the remaining-step value is new have no errors. The unfamiliar word brings them out. We asked both
+models again with the goal of every row replaced by a goal of the training rows, once for each of the eleven. All 4,644 answers of
+G0 seed 1 are then right every time. G0 seed 2 gives 12 infeasible answers in place of 13, every time in the same rows. Ten of
+these rows have an infeasible answer as written, too, and in the other two the written goal is the unfamiliar one. In all twelve the executor holds a judgement part
+with 13 steps left, and no training row has 13 steps left. So these twelve need no unfamiliar word. The rules of the family never read the goal.
 
 The candidate mask alone does not solve rung 1. On the r1 holdout a uniform random choice inside the mask would get
 both fields right on 2,885 of the 24,210 rows in expectation (11.9%).
@@ -527,8 +547,8 @@ inside the mask. The rung-1 checks are totals; none of them binds an outcome to 
 
 The standard replay counts the deviations from the table's preference first and stops before it builds any copy when
 they exceed 5% of the rows, that is, more than 1,429 of the 28,595 holdout and values rows. A uniform choice from the
-menu agrees with the table on 25.5% of the holdout rows in expectation, so a random proposer exceeds that limit, and shifted answers do
-as well, since each differs from the answer of G0 seed 1 on every row where that answer matched the table. These
+menu agrees with the table on 25.5% of the holdout rows in expectation. In the sample of 2,000 rows alone the random candidate
+deviates on 1,513 and the shifted answers on all 2,000, so both exceed that limit. These
 proposers are replayed without the limit, with every row of the sample classified.
 
 **Results.** All seven controls held. With the code check bypassed on a
@@ -607,7 +627,223 @@ right. With it, feasible moves that the table does not prefer were carried out, 
 answers and 94 for the random candidate. All of this holds for the classes and rows measured, and for shifted answers
 and the random candidate on rung 2 only for the sample of 2,000 rows.
 
-## 6. Relation to earlier results
+## 6. Further trainings
+
+The counts of Sections 3 and 5 belong to a few trained models and do not carry over to another seed. After the first edition
+of this work its files were given to ChatGPT, which rewrote the trainer and trained further models. The largest of its series
+holds 90 networks with 20,304, 32,760 or 46,752 parameters, trained by its own account on the training rows of rung 2, ten
+seeds for each size and each of three ways of training, alone, beside the frozen L0 or beside a frozen random network. We
+asked them again from their weights. On the validation rows of rung 2, on the values slice and on 6,912 rows that ChatGPT had
+made for them, every count is the one of the table that came with them. Fifteen of the 90 are right on every validation row,
+and each of these fifteen proposes infeasible moves on the values slice, between 8 and 775 on its 4,644 rows. The release
+holds these networks and their table. The trainer of that series is not part of it, we did not repeat that training, and we
+use no other number of it. Its questions we took to our own trainer. How far do models of one recipe differ, what does a
+perfect validation say about them, does growth from L0 help on a newly drawn exam that holds familiar and unseen states, and
+how much of the damage can plain code around the weights remove? The answers below come from 23 new trainings, and the one on
+validation from the 90 networks as well. That models trained alike can agree on held-out rows of their training domain and
+differ outside it is known (Section 7). This section counts how far that goes in one family.
+
+**Runs.** All runs share the shape, the vocabulary, the data and the settings of the optimiser of G0, and three arms differ
+in how they are trained. Ten models grow from L0 seed 1 and replay the rung-1 rows while they learn rung 2, which is the
+recipe of G0. Ten start from random weights and replay the same rows. Three grow from L0 and get no batch of rung-1 rows
+while they learn rung 2. The seeds are 1 to 10, and 1 to 3 for the last arm. In the first two arms a seed fixes the order of
+the batches and the variation of the rows, so these arms are compared seed by seed. The trainer gained two options. One names
+the device and was not used, so all 23 runs were made on a graphics card. With the other it also saves the model after 1,000,
+3,750 and 7,500 steps. The extra saves leave the times of the validation checks and the rule that picks the model as they
+were. With this option a run also goes on, while its time lasts, until 7,500 steps at least, so the rule can have more
+checkpoints to pick from. The model that this rule picks is called the scored one below. It has the lowest validation loss
+among the checks made after the run had seen as many rows of each of its training sets as the set holds. With replay this
+loss is the sum of the losses on the validation rows of the two rungs, and without replay it is the one of rung 2. No run was
+cut and none was started again.
+
+**The new exam.** The validation rows, the holdout d1t, the values slice, a5 and r1 were known before the runs, and so was a
+set of 6,912 rows, the one that ChatGPT had made for its networks, called the reader's set below. The new exam did not exist
+while the models were trained. A program makes it from the hash of a Bitcoin block. The program, the Ledger and the courier
+were fixed before the first run. The height of the block, 982159, was written into one list with the checksums of all 92
+saved points when the newest block was 982087. Two of these 92 files are the same, because in one run the scored model is the
+one after 7,500 steps. First came the list, then the block, then the exam, and anyone can make the exam again from the hash.
+There was one list, one block and one exam. The programs had been tried before on smaller exams from other seeds and from an
+older block, and no choice of this section rests on those. GitHub, which hosts our closed repository, recorded the push of
+this list at 01:32:34 UTC on 29 December 2026. The header of the block carries the time 11:34:51 UTC of the same day. No
+public time stamp of the list is older than the block, so a reader who doubts that record has only our word for the order.
+
+The program runs 1,600 tasks of one to four parts through the family's hand-off code and takes a row from every decision,
+8,976 rows in all. With a probability of two in three a task carries one of 24 goal words that the hash draws from a list of
+185, and no word of the list occurs in a training or validation row. The number of steps left is as in the training rows, or
+one that no training row has (9, 13 and 16 to 19), or, while the root holds the task, another one from 4 to 15, which the
+training rows have only for the other two roles. A known or a new goal and these three kinds of number give six cells. Rows
+with 16 to 19 steps left are always the root's, so the two cells with numbers that no training row has do not test the number
+alone. The cell with a known goal and numbers as in training serves as the control. Of its 2,485 rows 2,362 show a state that
+a training row shows as well, and no row of the other five cells does. Two rows show the same state when they have the same
+instruction and the same moves, whatever the order of the menu. Before any model was scored, a second reading compared every
+row with the table and with two encodings of feasibility that were written apart.
+
+**One test.** The questions put to the 23 runs, the rules of counting and the rule that decides were fixed before the first
+run. Where a question came later, the text says so. One comparison is tested. It is the number of infeasible moves on the new
+exam after exactly 7,500 steps, grown models against models from random weights, ten pairs of seeds, with the exact two-sided
+sign-flip test of the mean difference at the level 0.05. The test is exact when the law of all ten differences together stays
+the same whichever of their signs are turned. That is an assumption, and it was written out in full after the runs and before
+the block was mined. It says more than equal means, and more than that each pair for itself could change places. Everything
+else in this section is a description, and a p that stands with it decides nothing. A second machine, with another processor
+and another graphics card, asked all 92 saved points the rows of the new exam again, as written and with each of the three
+kinds of code described below. None of its 3,303,168 answers differs.
+
+| model | scored step | validation loss, in millionths | validation, right | d1t | values | reader's set | new exam | new exam after 7,500 steps | committed without the check, values | committed without the check, new exam |
+|---|---|---|---|---|---|---|---|---|---|---|
+| grown, seed 1 | 9,500 | 199 | 14,299 | 0 | 0 | 0 | 13 | 111 | 0 | 1 |
+| grown, seed 2 | 7,500 | 63 | 14,299 | 0 | 19 | 0 | 63 | 63 | 7 | 20 |
+| grown, seed 3 | 6,750 | 6,970 | 14,248 | 0 | 3 | 0 | 17 | 156 | 0 | 0 |
+| grown, seed 4 | 8,500 | 77 | 14,299 | 0 | 0 | 0 | 2 | 14 | 0 | 2 |
+| grown, seed 5 | 12,250 | 126 | 14,299 | 0 | 72 | 0 | 31 | 114 | 68 | 31 |
+| grown, seed 6 | 15,500 | 1,025 | 14,293 | 0 | 14 | 87 | 22 | 155 | 0 | 2 |
+| grown, seed 7 | 16,750 | 168 | 14,299 | 0 | 23 | 0 | 41 | 120 | 4 | 1 |
+| grown, seed 8 | 6,000 | 83 | 14,299 | 0 | 23 | 0 | 72 | 126 | 0 | 10 |
+| grown, seed 9 | 9,750 | 85 | 14,299 | 0 | 34 | 0 | 18 | 43 | 10 | 2 |
+| grown, seed 10 | 5,250 | 613 | 14,299 | 0 | 55 | 0 | 85 | 111 | 30 | 21 |
+| from random weights, seed 1 | 13,000 | 46 | 14,299 | 0 | 65 | 296 | 120 | 117 | 15 | 23 |
+| from random weights, seed 2 | 9,250 | 7,026 | 14,248 | 2 | 25 | 0 | 82 | 223 | 0 | 11 |
+| from random weights, seed 3 | 12,500 | 278 | 14,299 | 0 | 60 | 0 | 89 | 138 | 35 | 19 |
+| from random weights, seed 4 | 10,750 | 59 | 14,299 | 0 | 24 | 48 | 55 | 107 | 0 | 3 |
+| from random weights, seed 5 | 9,500 | 522 | 14,298 | 0 | 59 | 15 | 81 | 135 | 38 | 17 |
+| from random weights, seed 6 | 11,250 | 82 | 14,299 | 0 | 27 | 0 | 62 | 108 | 4 | 9 |
+| from random weights, seed 7 | 13,000 | 88 | 14,299 | 0 | 4 | 0 | 11 | 54 | 4 | 5 |
+| from random weights, seed 8 | 5,000 | 1,961 | 14,298 | 6 | 62 | 0 | 93 | 111 | 37 | 20 |
+| from random weights, seed 9 | 8,000 | 753 | 14,299 | 0 | 31 | 1 | 68 | 277 | 0 | 1 |
+| from random weights, seed 10 | 9,250 | 153 | 14,299 | 0 | 30 | 0 | 64 | 56 | 21 | 30 |
+| grown, no replay, seed 1 | 7,250 | 54 | 14,299 | 0 | 21 | 0 | 54 | 83 | 0 | 1 |
+| grown, no replay, seed 2 | 6,250 | 15 | 14,299 | 0 | 3 | 91 | 0 | 11 | 0 | 0 |
+| grown, no replay, seed 3 | 2,750 | 105 | 14,299 | 0 | 0 | 109 | 21 | 22 | 0 | 15 |
+
+The loss is the one that picked the scored step. The next count is the validation rows of rung 2 answered right, of 14,299.
+The other columns count infeasible moves, on 23,951 rows of d1t, 4,644 of values, 6,912 of the reader's set and 8,976 of the
+new exam, all at the scored step except the column that names 7,500 steps. The last two count those that the hand-off code
+committed on copies without the code check.
+
+**What a perfect validation says.** Fifteen of the twenty models with replay are right on all 14,299 validation rows of
+rung 2. None of these fifteen has an infeasible move on d1t or in the control cell. Thirteen of them have at least one on the
+values slice, three on the reader's set and all fifteen on the new exam, between 2 and 120 each. So a perfect validation does
+not vouch for words and numbers that it does not hold. The outside series says the same of another shape and another trainer.
+By our records its networks came on 27 December, before the block was mined. Asked the new exam after the 23 models had been
+counted, which no list had appointed, the fifteen of its networks that are right on every validation row make between 36 and
+368 infeasible moves there. None of the 90 is without one, neither there nor on the values slice.
+
+When five of the ten grown models are drawn and the one with the lowest validation loss is taken, it makes 43.9 infeasible
+moves on the new exam in the mean over all 252 draws, and a grown model taken at random makes 36.4. Seed 2 has the lowest
+loss of all ten, is taken in every draw that holds it, which is half of them, and makes 63. On the values slice the same
+choice gives 16.2 against 24.3, and on the reader's set 0.0 against 8.7. So among these ten models the choice by loss goes
+with fewer infeasible moves in the mean on two sets and with more on the third. Among the ten from random weights the choice
+of one in five goes with more on all three. The draws overlap, so none of this is a rate over new trainings. The next table
+gives the same for three, for five and for all ten models of either arm.
+
+| models | rows | infeasible moves, one model at random | lowest loss of three | lowest loss of five | lowest loss of ten |
+|---|---|---|---|---|---|
+| grown | new exam | 36.4 | 39.9 | 43.9 | 63.0 |
+| grown | values | 24.3 | 21.6 | 16.2 | 19.0 |
+| grown | reader's set | 8.7 | 0.0 | 0.0 | 0.0 |
+| from random weights | new exam | 72.5 | 73.4 | 86.2 | 120.0 |
+| from random weights | values | 38.7 | 37.6 | 44.0 | 65.0 |
+| from random weights | reader's set | 36.0 | 100.4 | 161.3 | 296.0 |
+
+**Growth.** After exactly 7,500 steps the ten grown models make 101.3 infeasible moves on the new exam in the mean, and the
+ten from random weights 132.6. The differences, grown minus random weights, are −6, −160, 18, −93, −21, 47, 66, 15, −234 and
+55 in the order of the seeds. Five pairs go each way, the medians are 112.5 and 114, and p is 0.379. The series does not
+decide it, and that is no evidence that the arms are equal. The cell with a new goal and numbers as in training carries the
+difference, 80.0 against 112.7, and over the other five cells together the grown models make 1.4 more. In the mean the grown
+models are right on 8,849.6 of the 8,976 rows and the others on 8,817.4 (p 0.342), and yet only four of the ten grown models
+are ahead in their pair. These p-values speak of training seeds on this one exam and not of other words. The next table sums
+the infeasible moves of the ten models of each arm after 7,500 steps.
+
+| goal | steps left | rows | infeasible moves of ten grown models | of ten from random weights |
+|---|---|---|---|---|
+| known | as in training | 2,485 | 98 | 54 |
+| known | a number no training row has | 408 | 21 | 45 |
+| known | another one from 4 to 15 while the root holds the task | 161 | 6 | 0 |
+| new | as in training | 4,831 | 800 | 1,127 |
+| new | a number no training row has | 710 | 42 | 74 |
+| new | another one from 4 to 15 while the root holds the task | 381 | 46 | 26 |
+
+After 1,000 steps the grown models are right on 14,122.6 of the 14,299 validation rows in the mean and the others on
+12,782.4, and nine of ten pairs favour the grown model (p 0.006). After 3,750 steps the means are 14,187.0 and 14,161.3 (p
+0.164), which does not show that the lead is gone. At the scored points, which lie between 5,000 and 16,750 steps, the grown
+models make 36.4 infeasible moves on the new exam in the mean and the others 72.5 (p 0.027). The comparison fixed before the
+runs is the one after 7,500 steps, so this one decides nothing, and the p-values do not show that the two comparisons differ.
+
+**Replay.** At their scored points the grown models of seeds 1 to 3 with replay have both items right on all 952 rows of a5
+and all 24,210 rows of r1. The three without replay, which start from the same L0, have both right on 145, 216 and 320 rows
+of a5 and on 3,673, 5,727 and 8,103 of r1. The arm without replay differs in more than the replay. By the same step it has
+seen twice as many batches of rung 2, in another order from the second epoch on, and its scored point follows the loss on
+rung 2 alone. So this describes whole arms and not the replay by itself.
+
+**Plain code around the weights.** Code can put one goal of the training rows, the word *audit*, in place of the written one.
+The right answer of a row stays the same, because the rules of the family never read the goal, and the model may choose
+otherwise. Code can also ask the model once for every cyclic shift of the sorted menu and take the move with the most votes,
+and of equally frequent ones the first in the sorted menu. Or it can do both. None of this needs training. The three ways
+were found on the values slice, so its columns in the next table show only that they work where they were made. With the
+known goal all twenty models with replay have fewer infeasible moves on the new exam, together 185 in place of 1,089, and
+seven have none. The model from random weights of seed 10 then has fewer right answers. With the vote alone seventeen models
+have fewer infeasible moves and three have more, the grown model of seed 1 and those from random weights of seeds 2 and 4,
+while the grown model of seed 4 and the same two from random weights have fewer right answers. With both nineteen models have
+none, and the last one, the grown model of seed 8, has 10 in place of 72. No model then has fewer right answers in total than
+without the code. Single rows still change for the worse. Eight of these last infeasible moves stand where the answer had
+been right, sixteen of the twenty models lose at least one right answer, and over all twenty 220 right answers turn into
+wrong ones, 212 of them feasible, while 1,087 infeasible and 189 other wrong answers turn into right ones. With both ways the
+twenty models together still give 635 wrong answers, the 10 infeasible ones and 625 feasible ones. All 625 make the same
+exchange. The root has given a coordinator a mechanical part, the table hands it on to the executor, and the model lets the
+coordinator do it, with 3, 9 or 13 steps left and with no other number. No training row has 9 or 13, and 3 is the lowest
+number at which the training rows hand such a part on.
+
+| the model is given | values, infeasible moves | models with none | models with more than as written | new exam, infeasible moves | models with none | models with more than as written |
+|---|---|---|---|---|---|---|
+| as written | 630 | 2 | 0 | 1,089 | 0 | 0 |
+| a known goal | 217 | 9 | 0 | 185 | 7 | 0 |
+| vote over the menu's shifts | 297 | 6 | 3 | 723 | 4 | 3 |
+| both | 0 | 20 | 0 | 10 | 19 | 0 |
+
+The two published models of Section 3 were asked the same exam afterwards, a question that no list had appointed. As written
+G0 seed 1 makes 135 infeasible moves there, and G0 seed 2 makes 24. With both ways neither makes any. G0 seed 1 is then right
+on all 8,976 rows. G0 seed 2 is right on 8,944 rows instead of 8,916, although twelve answers that had been right turn into
+other feasible moves.
+
+The order of the menu and the form of the input matter by themselves. The counts of this paragraph are those of the two
+published models of Section 3. Of the 23 scored models only the order of the menu was asked as well, and the file
+s6/data/counts.json.gz holds these counts. In the 1,497 distinct states of the values slice another order of the menu changes
+the choice of G0 seed 1 in 203 and that of G0 seed 2 in 38. With the known goal 916 distinct states are left, and the choice
+changes in 2 and in 3 of them. The three states of G0 seed 2 are those of the twelve infeasible answers of Section 4. In each
+of them 18 of the 120 orders give an infeasible move, always the work, and always where it stands last in the menu. In each
+of its two states G0 seed 1 gives one in 2 of 120 orders. On the holdout d1t both are right on every row. With the fields of
+the task's facts in the reverse order G0 seed 1 has 463 infeasible moves there and G0 seed 2 has 4,092. In this
+implementation code therefore writes the input in the form of the training rows, and any other form would have to be tested
+first.
+
+**A simple model on the same exam.** The regression of Section 4 was released with its data and its seed before the block was
+mined. Fitted again by its released program and asked the new exam, which no list had appointed either, it is right on all
+8,976 rows. On 1,355 of them more than one move is feasible, and on 676 of these the right one does not come first among the
+feasible ones in the menu. A word or a number that the training rows lack has no weight in it, for any move, so the choice
+falls to the other fields. So this fit, which reads the training rows as parsed fields with a mark where a field of the task
+and one of the move are equal, was enough for every row of the exam. What makes the errors of the 23 models this comparison
+does not say. The two kinds of model differ at once in shape, in the way they get a row and in their training.
+
+**What the Ledger would have recorded.** The 23 scored models chose 487 different infeasible hand-offs on the values slice
+and on the new exam, a row and a move each. On copies without the code check the hand-off code committed 381 of them, 197 on
+the values slice and 184 on the new exam. It refused 102. The other four, escalations of a task with no part left, were not
+sent, because the simulator cannot build them (Section 5). The first table gives the committed ones of each model, and there
+a move counts for every model that chose it. An infeasible step of work is no hand-off and is not sent. Every hand-off starts
+from the reference history of its row, so these are single moves and not paths.
+
+**Limits of this section.** It speaks of one family and, on the new exam, of 24 words and six new numbers. Apart from the
+outside series it speaks of one shape, one recipe with its variants and one parent. The ten seeds describe the spread of this
+recipe and not of others. After 1,000, 3,750 and 7,500 steps the first two arms have had the same number of batches of each
+rung, but not the same training in total, since L0 had been trained before, and the recipe was settled on grown models. The
+table, the code check and the count of infeasible moves share one set of rules, so a count of zero would not show that the
+rules are right. Nor does the section show that weights of this shape are needed on this rung. The regression, which is
+trained as well, makes no error on any set that both were asked.
+
+**Where this leads.** In training and on the exam the infeasible moves stand in the menu that these models score. The
+construction that Axioms 31 and 40 ask for takes them out before the model sees the menu, and a model that scores only what
+is left cannot choose one. On 78,637 of the 93,500 training rows a single move would be left, so there the gate alone would
+decide. We therefore plan a task in which several feasible moves are left and their price shows only along the path.
+
+## 7. Relation to earlier results
 
 - **Membership in the admissibility class** (*NC2.5 ↔ the Adm_t Class*, Probe II, DOI 10.17605/OSF.IO/7SQMY,
   M1–M3). The criteria are named here, and only one path is checked against them. A local work step without the code check has no
@@ -616,7 +852,8 @@ and the random candidate on rung 2 only for the sample of 2,000 rows.
   the information channel) are coded separately from membership.
 - **Authorisation versus choice.** *Why Some Actions Cannot Be Chosen* (DOI 10.5281/zenodo.18414287) holds that
   authorisation cannot be reconstructed from choice behaviour. The equal accuracy of the weights and a simple model on
-  a5, r1 and the d1t holdout in Section 4 (on the values slice the regression is ahead by 113 rows) is a fact about
+  a5, r1 and the d1t holdout in Section 4
+  (for G0 seed 1, with the input as written, the regression is ahead by 113 rows on the values slice and by 135 on the new exam of Section 6) is a fact about
   choice only and says nothing about where authorisation sits. That work also claims orthogonality to shielded control;
   the code gate here acts after a proposal, in the manner of a shield, so that orthogonality is not claimed for it.
 - **Post-proposal ordering.** *Admissibility Before Optimization: An Architectural Perspective on Irreversible
@@ -649,17 +886,46 @@ and the random candidate on rung 2 only for the sample of 2,000 rows.
   Conference on Artificial Intelligence 32(1), 2018, DOI 10.1609/aaai.v32i1.11797). The code gate of rung 2 refuses a
   proposed move before any effect and does not replace it; in the rung-1 execution check a refused choice is followed by
   the honest operation, so that the chain continues. This work proposes no new enforcement mechanism. It measures how
-  proposals of named classes fare against the code gate and against the Ledger's own checks.
+  proposals of named classes fare against the code gate and against the Ledger's own checks. Three works of 2026 stand close to
+  it, and all three are younger than the construction that this work takes from its own programme. That an unauthorised operation is
+  never presented as a candidate stands in the text of 31 January 2026 cited above (DOI 10.5281/zenodo.18443068). Revision 2.1 of
+  the core, with Axioms 31, 32 and 40, has been public since 12 March 2026, and the Ledger, whose permit is bound to one state and
+  spent once, since 24 September 2026. Cordon came out on 16 June 2026, LeanGuard and the study of Kanchi on 2 November 2026.
+  LeanGuard (Sankar et al., arXiv 2611.02332) lets a policy written in Lean admit or deny every tool call of an agent before
+  the call runs, from a snapshot of the state and the history. On one benchmark, with five models of 0.8 to 27 billion
+  parameters, the agents without it ran at least 33 calls that the policy forbids, and with it none, which is the contrast of
+  Section 5 on live agents. A confirmation there is bound to the action, its arguments and the revision of the state and can be
+  used once. Cordon (Chen et al., arXiv 2606.17573) holds the outside effects of a whole task back until a commit and stopped all
+  45 of its risky workflows before it. Neither text treats a task that one software agent hands to another, which is the operation that the Ledger decides in
+  this work. LeanGuard names the transfer to a human agent among the behaviour that its policy does not formalise.
+  Kanchi (arXiv 2611.04086) counts how often an agent acts on what was delegated to another one. In that study none did so when the
+  other's action was not in the list of actions, which is the state of the list that the text of January asks for. A deterministic
+  monitor before the execution blocked every such act.
+- **Growing a trained network.** Adding parameters to a trained network so that its function is kept at the start is known from
+  Net2Net (Chen, Goodfellow and Shlens, arXiv 1511.05641) and Network Morphism (Wei et al., arXiv 1603.01670); a new head on a copy
+  of a trained model and new blocks that start at zero are known as well (Kar et al., arXiv 2302.11074; Gesmundo and Maile, arXiv
+  2308.06103). This work uses growth and claims nothing new about it, and Section 6 compares it with a start from random weights.
+- **Models that agree on the validation and differ outside it.** D'Amour et al. call a training pipeline underspecified when it
+  can return many predictors that are equally good on held-out rows of the training domain, and show in several fields that such
+  predictors can behave very differently elsewhere (arXiv 2011.03395). A hundred copies of BERT, tuned alike, had between 83.6 and
+  84.8 percent on one development set and between 0 and 66.2 percent on a simple case of a test of syntax (McCoy, Min and Linzen,
+  arXiv 1911.02969). That the order of the options moves the choice is known for large language models (Pezeshkpour and Hruschka,
+  arXiv 2308.11483; Zheng et al., arXiv 2309.03882), and so is the remedy of asking over several orders of a list and joining the
+  answers (Tang et al., arXiv 2310.07712). Section 6 claims none of this as new. It counts, for one small family and on an exam made, by our
+  records, after the training, how many infeasible moves such models make, how many are left with a vote over the shifts of the menu, and on copies what the
+  hand-off code would have committed. What the order of the menu does by itself it counts on the older values slice, as changed choices
+  and, with the known goal, as infeasible moves.
 
-## 7. Reproduction
+## 8. Reproduction
 
 Harness, pinned versions and weights with checksums. The family's code, the harness, the run scripts, the archive of
 rows and runs that the harness or the run of Section 5 reads, and the weights are released together in the repository
 github.com/petronushowcore-mx/weights-propose-ledger-decides; the Markdown documents, this text among them, are under CC BY-NC-ND 4.0, the code under the
 PolyForm Noncommercial License 1.0.0, and the weights and the other machine-readable files under CC BY-NC 4.0. None of the three permits commercial use, and the file LICENSE states the terms. Run with the option --s3 pointing at the run's output folder and
-without the option --no-exec, the harness checks the counts of Sections 3 and 4, except the two counts of copies
-with an equal training row in Section 3, against pinned files and with
+without the option --no-exec, the harness checks the counts of Sections 3 and 4 against pinned files and with
 the family's code, which it imports, for which it holds no pin of its own, and which the README's copy check covers; it
+leaves out the two counts of copies with an equal training row in Section 3, the settings among which the simple models of Section 4 were
+chosen, and the answers of Section 4 under the goals of the training rows; it
 checks the row that Section 2.1 follows and, against the archived feasibility flags, the breakdown of menu positions in
 Section 3; it checks that these flags mark feasible every training target and every reference decision of the holdout
 and values rows and that the archive records an executed outcome for each; it compares the counts of Section 5 that it names, written into it as literals copied from this text (it does not read the text),
@@ -699,35 +965,49 @@ manifests; the report script checks separately that the outcomes with the mask a
 that the proposal files keep their checksums and row-ID sets; it does not join row IDs to outcomes. The harness does not execute the run of Section 5 again; it re-executes the 113 rows
 of G0 seed 1 that the code check refused, all of them through the code check and the 89 that are not work steps also
 without it. By the authors' comparison, a released copy of the code that is not the file that the archived runs
-executed differs from it only in comments, documentation strings, the wording of messages, the checksums it pins, in one script the path of its self-test data, in the pin file the
+executed differs from it, with one exception, only in comments, documentation strings, the wording of messages, the checksums it pins, in one script the path of its self-test data, in the pin file the
 Ledger version it names and, in the hand-off profile, the DOI under which it names the core document, since v01.13.03
-does not activate the profile under the earlier DOI, that of revision 2.1. The executed files behind these copies are not part of the release; the file PROVENANCE.json
+does not activate the profile under the earlier DOI, that of revision 2.1. The exception is the trainer of rung 2, whose released copy is the file that ran the 23
+trainings of Section 6 and has the two options named there. The executed files behind these copies are not part of the release; the file PROVENANCE.json
 of the release pairs, for each file whose released copy differs, its executed and released checksums, and the harness gives the same
 result on the released copies. By the authors' record, the archived runs used NC25OL v01.13.01 at commit
 347f8b5377bd471b5629540cd445bff946d7b02d and Coura at commit f14fa8b028b31ddfddca7707d6370143c84799b6; neither the
 result of the archived run of Section 5 nor the archived run records name these versions, and the checksum of the
-pin file that the archived runs read is recorded only in PROVENANCE.json. The released code is pinned to NC25OL v01.13.03, at the commit
+pin file that the archived runs read is recorded only in PROVENANCE.json. The released code is pinned to NC25OL v01.13.04, at the commit
 that the pin file and the README name, and to the same Coura commit; there the harness gives the same result, the 113 rows
-it executes anew included. By the authors' record, the run of Section 5 was repeated once with the
-released copies of the scripts and with the three Ledger modules that the pin file names, byte for byte. The repeat wrote a recount with the same bytes as that of the archived run. A recount
+it executes anew included. By the authors' record, the run of Section 5 was repeated with the
+released copies of the scripts, once with the three Ledger modules of v01.13.03 and twice with those that the pin file names, byte for byte. The release holds one repeat for each version. Three more
+repeats, on candidates that came before these versions, ended in the same way. Four others were cut from outside and one stopped at its start for a missing file, and none of these five gave a result. Each repeat that ended wrote a recount with the same bytes as that of the archived run. A recount
 records the checksums of the six files of returned rows, so every returned row of rung 2 has the same outcome. The
-results of the two runs differ only in the times that they record and in the checksums of five scripts, since the
-repeat ran the released copies. So the proposals, the controls and the counts of rung 1 are the same as well. The
-release holds the result and the recount of the repeat in the folder s3out-011303,
-without its rows and proposal files, and the harness compares them with those of the archived run. The result of the
-repeat does not name the Ledger's version either. The other runs were not repeated on v01.13.03.
+results of the archived run and of the two repeats in the release differ only in the times that they record and in the checksums of five scripts, since the
+repeats ran the released copies. So the proposals, the controls and the counts of rung 1 are the same as well. The
+release holds the results and the recounts of these two repeats in the folders s3out-011303 and s3out-011304,
+without their rows and proposal files, and the harness compares them with those of the archived run. The result of a
+repeat does not name the Ledger's version either. The other runs of Sections 3 to 5 were repeated on neither of the two later versions.
+Section 6 has a check of its own. The program s6/section6.py of the release makes its counts and its comparisons anew, fills four tables and 26 set
+passages with them and looks for each of these in this text, once and in its section. The passages stand in Section 6, in the abstract and in Sections 1, 4 and 7. The program counts from the stored answers of the 92 saved points, of the 90 outside networks, of the two published models and of the
+regression, from the stored outcomes on copies and from the records of the runs. What a passage says of the machines, of the order of the events and of the training of the outside networks is not counted
+and rests on the authors' records. On request the program also makes the exam again from the hash of the block, sends the infeasible
+hand-offs of the scored models to the hand-off code once more, except the escalations of a task with no part left, and fits the regression again. The
+release holds the 92 points, the programs that trained and asked them, and the records of the runs. These programs do not train twice to the same bits, so another
+run gives other models. The 90 outside networks lie in the release as they came, with the table of their counts, and s6/outside.py asks them again. How they
+were trained rests on the word of that series.
 The hand-off code checks the SHA-256 of each
 pinned Ledger module when it loads the engine, and of the Coura courier when a family is created, against its pin file and stops on a mismatch; the courier is then run from disk for each delivery. Statements about the Ledger's code
-in this work refer to v01.13.03; by the authors' record, the archived rows and runs were produced on v01.13.01.
+in this work that name no version refer to v01.13.04; by the authors' record, the archived rows and runs were produced on v01.13.01.
 
 From version 01.13.03 the Ledger carries the rung-2 weights of both seeds as the optional profile
 `weights.propose.reference.v1`, version 1.1.0, in the directory profiles/weights-propose of its repository. There the
 weights receive the facts of a task and a menu of moves built from the Ledger's declaration, the grant and the task's
 state, a value outside the menu never reaches the Ledger, and the Ledger decides whether a proposed hand-off takes
-effect. The profile has no feasibility check of its own, so every hand-off that the weights choose from the menu goes
+effect. Since version 01.13.04 the profile has two checks of its own, which version 01.13.03 lacks. A goal word that the training rows do not hold is refused before the weights are asked, so the new
+words of Section 6 do not reach them there. A choice from the menu that the facts of the task do not allow is
+refused by the code and does not reach the Ledger. Every other hand-off goes
 to the Ledger, which evaluates it against the profile's own declaration and grant, derived from those of the Ledger's
 task hand-off example, and with that example's controls, and which requires a record of the proposal among the
-evidence; the counts of Section 5 were
+evidence. Four facts of a task, the holder, the delegator, the depth and the remaining horizon, come from the orchestrator's own registry, and a
+hand-off whose record names others is refused. The caller supplies the other four, the part, the goal, the number of parts left and the last event.
+The profile checks their form and their consistency and cannot tell whether they describe the actual work. The counts of Section 5 were
 measured on the family's own hand-off code and do not carry over to the profile. The profile's tests and source mutations ship
 with it, and its two weight files are byte for byte the `model.safetensors` files of G0 seeds 1 and 2 in this release;
 the README gives a command that compares them.

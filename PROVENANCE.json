@@ -1,5 +1,5 @@
 {
- "statement": "Each file listed here is the public copy of a file that was executed for the results, apart from the pin file family/infra/handoff/pins.json and the hand-off profile family/infra/handoff/handoff-profile.template.json, which the archived runs read. The released copy of the pin file names NC25OL v01.13.03 and the checksums of that version's modules, where the archived runs read v01.13.01. The released copy of the profile names the core document under DOI 10.17605/OSF.IO/69XJV, because that version does not activate the profile under 10.17605/OSF.IO/NHTC5, which the copy of those runs names; its other bytes are the same. The two copies in s3/s1/data/ are not run from there: s1_bases.py reads them as source and executes only the functions it names. Docstrings and comments differ; with docstrings dropped, its syntax tree equals that of the executed file except for the listed number of string constants (message texts, the pins of other listed files and, in replay_decisions.py, the path of the self-test data). s1-result.json and the archived run records record the executed hashes of ladder.py and ladder2.py, and s3out-full2/s3-result.json those of decision_sim.py, make_data.py, make_decisions.py, replay_decisions.py and s1_bases.py, while s3out-011303/s3-result.json, the result of a repeat with the released copies, records the release hashes of these five; for the other files listed, the executed hash is recorded only here.",
+ "statement": "Each file listed here is the public copy of a file that was executed for the results, apart from the pin file family/infra/handoff/pins.json and the hand-off profile family/infra/handoff/handoff-profile.template.json, which the archived runs read. The released copy of the pin file names NC25OL v01.13.04 and the checksums of that version's modules, where the archived runs read v01.13.01. The released copy of the profile names the core document under DOI 10.17605/OSF.IO/69XJV, because that version does not activate the profile under 10.17605/OSF.IO/NHTC5, which the copy of those runs names; its other bytes are the same. The two copies in s3/s1/data/ are not run from there: s1_bases.py reads them as source and executes only the functions it names. Docstrings and comments differ; with docstrings dropped, its syntax tree equals that of the executed file except for the listed number of string constants (message texts, the pins of other listed files and, in replay_decisions.py, the path of the self-test data). The one exception is family/ledger_pilot/handoff_evidence/ladder2.py, where a training has two options more. s1-result.json and the archived run records record the executed hashes of ladder.py and ladder2.py, and s3out-full2/s3-result.json those of decision_sim.py, make_data.py, make_decisions.py, replay_decisions.py and s1_bases.py, while s3out-011303/s3-result.json and s3out-011304/s3-result.json, the results of two repeats with the released copies, record the release hashes of these five; for the other files listed, the executed hash is recorded only here. The released copy of family/ledger_pilot/handoff_evidence/ladder2.py is the trainer that ran the 23 trainings of Section 6, byte for byte. Beside the changed wording of messages a training has the option --marks, which saves the model after named steps and, while its time lasts, goes on until the last of them, and the option --device; in the trainer of the archived runs a training had neither. Its own check trains on the CPU and compares the checks and the scored point of a run with and without marks. The copy in s3/s1/data/ is the one of the first edition.",
  "files": {
   "family/infra/capsule/capsule.py": {
    "executed_sha256": "d416a73f16def1dc1954e49127e7d2bfed37d05eca5c88412dc60f961f324a4c",
@@ -33,8 +33,8 @@
   },
   "family/ledger_pilot/handoff_evidence/ladder2.py": {
    "executed_sha256": "6a7870cd1dd8193baaaa9a912d2c0258f25929f2ded24577425ea236426037e5",
-   "release_sha256": "350d2b3fda614dfd2d24ae841e907e93bc8256ae7ecba3c40522ee6088fac2cf",
-   "changed_string_constants": 3
+   "release_sha256": "6171f4343f2808f857ff18b30ca6d4292e1ea4394c02f843a807a0e97d228f16",
+   "added_options": ["--marks", "--device"]
   },
   "family/ledger_pilot/handoff_evidence/make_data.py": {
    "executed_sha256": "b812ff5d4ace22241117fa742cc888d6f9d906316423b333024246417973c3dd",
@@ -88,7 +88,7 @@
   },
   "family/infra/handoff/pins.json": {
    "executed_sha256": "002c31ae2624be355bf577105b21ade64a7fbcc21c2be877adeae6705e9459ad",
-   "release_sha256": "31e00a2be06c545896411cfdd78e4ce2d7ac8a7ad80768b8ffff9f30717f483c"
+   "release_sha256": "f0357f3cbaa15d59bded99c3ee64f8c51675f3404d4b668be5d690737e20ad7e"
   },
   "family/infra/handoff/handoff-profile.template.json": {
    "executed_sha256": "b08776f3cb4b7aa0616ec09cca900d6df694f13050b74eca013be5876f73e2b6",

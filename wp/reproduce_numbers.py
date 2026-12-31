@@ -33,7 +33,7 @@ def read_input(path):
     """Returns what the input file asks for and the folder of the run."""
     try:
         asked = json.loads(Path(path).read_text(encoding="utf-8"))
-    except (OSError, ValueError) as failure:
+    except (OSError, ValueError, RecursionError) as failure:
         raise InputError("%s is not a readable JSON file (%s)" % (path, type(failure).__name__)) from failure
     if not isinstance(asked, dict) or sorted(asked) != list(KEYS):
         raise InputError("the input must hold exactly the keys " + ", ".join(KEYS))
@@ -42,8 +42,12 @@ def read_input(path):
             raise InputError(key + " must be a string that is not empty")
     if not re.fullmatch("[0-9a-f]{64}", asked["recount_sha256"]):
         raise InputError("recount_sha256 must be 64 hexadecimal digits in lower case")
-    folder = (ROOT / asked["run_folder"]).resolve()
-    if not folder.is_relative_to(ROOT) or not (folder / "s3-result.json").is_file():
+    try:
+        folder = (ROOT / asked["run_folder"]).resolve()
+        usable = folder.is_relative_to(ROOT) and (folder / "s3-result.json").is_file()
+    except (OSError, ValueError, RuntimeError):  # a name with a NUL, or a circle of links
+        usable = False
+    if not usable:
         raise InputError("run_folder must name a folder of this release that holds s3-result.json")
     return asked, folder
 

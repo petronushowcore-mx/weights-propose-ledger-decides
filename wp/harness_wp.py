@@ -31,7 +31,7 @@ result, with the returned rows, the archive, the run's proposal files and the ad
 outcomes only as totals; section 7 of the paper names statements of section 5 that rest on the code rather than on the
 rows). R5.0a compares with the archive the move, the match and the feasibility of every returned row that the harness
 opens. R5.28 and R5.29 rebuild the proposals of every class by the rule of the class and compare them with the files
-that the run wrote. R5.30 compares the result and the recount of the repeat of the run, in s3out-011303, with those
+that the run wrote. R5.30 and R5.31 compare the result and the recount of each repeat of the run, in s3out-011303 and s3out-011304, with those
 of the archived run, the results without the times and the script checksums that they record, and the script checksums
 that the repeat names with the files of this copy; for the result of the repeat the harness holds no pin. R2.2h to R2.2k
 execute the 113 refused rows of G0 seed 1 anew. The harness prints one line per check, and a line may carry several
@@ -259,6 +259,12 @@ def replay_counts(s2):
     check("R2.2g2 archived replay of G0 seed 1: deviating rows and their answers, equal to those of the pinned answers",
           (len(rep["deviations"]), sorted([d["id"], d["answer"]] for d in rep["deviations"])
            == sorted([i, chosen(i, g0[i])] for i in dev)), (113, True))
+    told = {i: (json.loads(written[i][0]["instruction"]), *chosen(i, g0[i])) for i in dev}
+    back = [(f["holder"], f["depth"], to, f["part"] != "none") for f, action, to in told.values() if action == "RESULT_RETURN"]
+    late = [f["remaining"] < 3 for f, action, to in told.values() if action == "TASK_DELEGATE"]
+    check("R2.2g3 answers of G0 seed 1: returns, of them from an executor at depth one to the root with an unfinished part;"
+          " delegations, of them with fewer than three steps left",
+          (len(back), back.count(("executor", 1, "root", True)), len(late), sum(late)), (7, 7, 57, 31))
     dev2 = [i for i in written if s2[i] != written[i][0]["decision"]]
     fea2 = [i for i in dev2 if written[i][1]["feasible"][s2[i] - 1]]
     work2 = [i for i in fea2 if json.loads(written[i][0]["candidates"][s2[i] - 1])["action"] == "WORK"]
@@ -282,6 +288,14 @@ def replay_counts(s2):
     check("R2.3c archived replay of G0 seed 2: deviating rows and their answers, equal to those of the pinned answers",
           (len(rep2["deviations"]), sorted([d["id"], d["answer"]] for d in rep2["deviations"])
            == sorted([i, chosen(i, s2[i])] for i in dev2)), (108, True))
+
+    def outcome(i, k):  # whether the row calls answer k feasible, and what the code check then does with it
+        if not written[i][1]["feasible"][k - 1]:
+            return "refused", "REFUSED_BY_CODE"
+        return "feasible", "LOCAL" if chosen(i, k)[0] == "WORK" else "COMMITTED"
+    check("R2.3d archived replays of both seeds: class and outcome of every deviating row, as its own answer has them",
+          [sorted((d["id"], d["class"], d["gated"]) for d in replay["deviations"]) == sorted((i, *outcome(i, answers[i])) for i in rows)
+           for replay, answers, rows in ((rep, g0, dev), (rep2, s2, dev2))], [True, True])
     # the row that section 2.1 follows, and the steps of its task in the reference
     row, there = written[EXAMPLE]
     f, record = json.loads(row["instruction"]), next(d for d in rep["deviations"] if d["id"] == EXAMPLE)
@@ -826,28 +840,30 @@ def s3_facts(s3_out, res, rep, written):
 
 
 def repeat_facts(res):
-    """R5.30. The repeat of the run of section 5, by its result and its recount in s3out-011303. By the authors' record it
-    ran on NC25OL v01.13.03, which neither of the two files names.
+    """R5.30 and R5.31. The repeats of the run of section 5, by their results and recounts in s3out-011303 and s3out-011304. By the authors' record
+    they ran on NC25OL v01.13.03 and on v01.13.04, which none of the files names.
 
     A recount holds no times and records the checksums of the six files of returned rows, so a recount with the bytes of
     the archived one means the same outcome for every returned row of rung 2. The two results are compared without their
     times and without the checksums of five scripts, since the archived one names the files that ran and the repeat the
-    released copies. Those that the repeat names must be the files of this copy. Not all its times may be those of the
-    archived run, or the folder would hold the archived result again and no repeat."""
+    released copies. Those that a repeat names must be the files of this copy. Not all its times may be those of one
+    run before it, or its folder would hold an earlier result again and no repeat."""
     def split(result):
         rest = {k: v for k, v in result.items() if k not in ("seconds", "pool_seconds", "pins", "s1_script")}
         rest["rung2"] = {n: {k: v for k, v in c.items() if k != "process_seconds"} for n, c in result["rung2"].items()}
         times = [result["seconds"], result["pool_seconds"]] + [c["process_seconds"] for c in result["rung2"].values()]
         return json.dumps(rest, sort_keys=True), times, dict(result["pins"], **{"s1_bases.py": result["s1_script"]})
 
-    folder, code = ROOT / "s3out-011303", ROOT / "family" / "ledger_pilot" / "handoff_evidence"
+    code, others = ROOT / "family" / "ledger_pilot" / "handoff_evidence", []
     rest, times, ran = split(res)
-    again, later, named = split(json.loads((folder / "s3-result.json").read_bytes()))
     here = {n: sha((S1DIR if n == "s1_bases.py" else code) / n) for n in ran}
-    seen = sha(folder / "s3-report-12.json") == S3_REPORT, again == rest, later != times, named == here
-    check("R5.30 the repeat in s3out-011303: its recount has the bytes of the archived one; its result says the same"
-          " without the times and the script checksums; not all its times are those of the archived run; the five scripts"
-          " that it names are those of this copy", seen, (True, True, True, True))
+    for number, name in (("R5.30", "s3out-011303"), ("R5.31", "s3out-011304")):
+        again, later, named = split(json.loads((ROOT / name / "s3-result.json").read_bytes()))
+        seen = sha(ROOT / name / "s3-report-12.json") == S3_REPORT, again == rest, later not in [times, *others], named == here
+        others.append(later)
+        check(number + " the repeat in " + name + ": its recount has the bytes of the archived one; its result says the same"
+              " without the times and the script checksums; its times are those of no run before it; the five scripts"
+              " that it names are those of this copy", seen, (True, True, True, True))
 
 
 def main():
@@ -881,10 +897,10 @@ def main():
         by_rule(s3_out, s3_read[0], S, data, refit, written, g0, s2)
         repeat_facts(s3_read[0])
     # the number of check lines each mode runs, counted from the calls above; R2.2h-k need the re-execution, and
-    # R1.4b, the 34 lines of s3_facts, the two of by_rule and R5.30 need --s3
+    # R1.4b, the 34 lines of s3_facts, the two of by_rule, R5.30 and R5.31 need --s3
     full = s3_out is not None and not args.no_exec
     check("H.0 check lines run in this mode", len(RESULTS),
-          {(True, True): 98, (True, False): 94, (False, True): 60, (False, False): 56}[(s3_out is not None,
+          {(True, True): 101, (True, False): 97, (False, True): 62, (False, False): 58}[(s3_out is not None,
                                                                                       not args.no_exec)])
     bad = [n for n, ok in RESULTS if not ok]
     if bad:

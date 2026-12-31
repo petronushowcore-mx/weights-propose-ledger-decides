@@ -1,0 +1,552 @@
+{
+ "repeated": {
+  "known-plain": 2362
+ },
+ "changes": {
+  "ledger-ladder-r2-s4-G0-s1-scratch/best.pt": {
+   "feasible to feasible": 7,
+   "feasible to right": 1,
+   "infeasible to right": 120,
+   "right to feasible": 24,
+   "right to right": 8824
+  },
+  "ledger-ladder-r2-s4-G0-s1/best.pt": {
+   "feasible to feasible": 31,
+   "feasible to right": 51,
+   "infeasible to right": 13,
+   "right to feasible": 1,
+   "right to right": 8880
+  },
+  "ledger-ladder-r2-s4-G0-s10-scratch/best.pt": {
+   "feasible to feasible": 25,
+   "infeasible to right": 64,
+   "right to feasible": 28,
+   "right to right": 8859
+  },
+  "ledger-ladder-r2-s4-G0-s10/best.pt": {
+   "feasible to feasible": 9,
+   "feasible to right": 7,
+   "infeasible to right": 85,
+   "right to feasible": 12,
+   "right to right": 8863
+  },
+  "ledger-ladder-r2-s4-G0-s2-scratch/best.pt": {
+   "feasible to feasible": 26,
+   "infeasible to right": 82,
+   "right to feasible": 37,
+   "right to right": 8831
+  },
+  "ledger-ladder-r2-s4-G0-s2/best.pt": {
+   "feasible to feasible": 10,
+   "infeasible to right": 63,
+   "right to feasible": 22,
+   "right to right": 8881
+  },
+  "ledger-ladder-r2-s4-G0-s3-scratch/best.pt": {
+   "feasible to right": 5,
+   "infeasible to right": 89,
+   "right to right": 8882
+  },
+  "ledger-ladder-r2-s4-G0-s3/best.pt": {
+   "feasible to feasible": 86,
+   "infeasible to right": 17,
+   "right to feasible": 9,
+   "right to right": 8864
+  },
+  "ledger-ladder-r2-s4-G0-s4-scratch/best.pt": {
+   "feasible to feasible": 8,
+   "feasible to right": 3,
+   "infeasible to right": 55,
+   "right to feasible": 23,
+   "right to right": 8887
+  },
+  "ledger-ladder-r2-s4-G0-s4/best.pt": {
+   "feasible to feasible": 52,
+   "feasible to right": 26,
+   "infeasible to right": 2,
+   "right to feasible": 1,
+   "right to right": 8895
+  },
+  "ledger-ladder-r2-s4-G0-s5-scratch/best.pt": {
+   "feasible to right": 10,
+   "infeasible to right": 81,
+   "right to right": 8885
+  },
+  "ledger-ladder-r2-s4-G0-s5/best.pt": {
+   "feasible to feasible": 49,
+   "feasible to right": 20,
+   "infeasible to right": 31,
+   "right to feasible": 4,
+   "right to right": 8872
+  },
+  "ledger-ladder-r2-s4-G0-s6-scratch/best.pt": {
+   "feasible to feasible": 4,
+   "feasible to right": 2,
+   "infeasible to right": 62,
+   "right to feasible": 13,
+   "right to right": 8895
+  },
+  "ledger-ladder-r2-s4-G0-s6/best.pt": {
+   "feasible to feasible": 46,
+   "feasible to right": 25,
+   "infeasible to right": 22,
+   "right to feasible": 7,
+   "right to right": 8876
+  },
+  "ledger-ladder-r2-s4-G0-s7-scratch/best.pt": {
+   "feasible to feasible": 15,
+   "feasible to right": 11,
+   "infeasible to right": 11,
+   "right to feasible": 2,
+   "right to right": 8937
+  },
+  "ledger-ladder-r2-s4-G0-s7/best.pt": {
+   "feasible to feasible": 18,
+   "feasible to right": 8,
+   "infeasible to right": 41,
+   "right to feasible": 3,
+   "right to right": 8906
+  },
+  "ledger-ladder-r2-s4-G0-s8-scratch/best.pt": {
+   "infeasible to right": 93,
+   "right to right": 8883
+  },
+  "ledger-ladder-r2-s4-G0-s8/best.pt": {
+   "feasible to feasible": 17,
+   "feasible to right": 6,
+   "infeasible to infeasible": 2,
+   "infeasible to right": 70,
+   "right to feasible": 4,
+   "right to infeasible": 8,
+   "right to right": 8869
+  },
+  "ledger-ladder-r2-s4-G0-s9-scratch/best.pt": {
+   "feasible to feasible": 10,
+   "feasible to right": 2,
+   "infeasible to right": 68,
+   "right to feasible": 22,
+   "right to right": 8874
+  },
+  "ledger-ladder-r2-s4-G0-s9/best.pt": {
+   "feasible to right": 12,
+   "infeasible to right": 18,
+   "right to right": 8946
+  }
+ },
+ "hand_offs": {
+  "fresh committed": 184,
+  "fresh not sent": 1,
+  "fresh refused": 75,
+  "values committed": 197,
+  "values not sent": 3,
+  "values refused": 27
+ },
+ "block": {
+  "exam": 982159,
+  "newest": 982087,
+  "time": 1798544091
+ },
+ "making": {
+  "tasks": 1600,
+  "words": 24,
+  "pool": 185
+ },
+ "left_with_both_ways": {
+  "infeasible": 10,
+  "feasible": 625,
+  "exchanges": [
+   [
+    "coordinator<root d1 mech room",
+    "{\"action\": \"WORK\", \"to\": \"coordinator\"}",
+    "{\"action\": \"TASK_DELEGATE\", \"to\": \"executor\"}"
+   ]
+  ],
+  "by_steps_left": {
+   "3": 84,
+   "9": 223,
+   "13": 318
+  },
+  "training": {
+   "taken": [
+    1,
+    2
+   ],
+   "right": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15
+   ],
+   "numbers": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64
+   ]
+  }
+ },
+ "second": {
+  "answers": 3303168,
+  "different": 0
+ },
+ "training": {
+  "rows": 93500,
+  "with_one_feasible_move": 78637
+ },
+ "published": {
+  "G0-s1/best.pt": {
+   "sha256": "6a56634bcee763e386fd2d018eb692a9d82fe71eb8bf6cd00a186e0203b505d0",
+   "states": 1497,
+   "changing": 203,
+   "states_with_known_goal": 916,
+   "changing_with_known_goal": 2,
+   "d1t_wrong": 0,
+   "values_wrong": 113,
+   "with_each_goal": {
+    "goals": 11,
+    "right": [
+     4644
+    ],
+    "infeasible": [
+     0
+    ],
+    "infeasible_as_written": 113,
+    "same_rows": true,
+    "as_written_too": 0,
+    "goals_of_the_others": [],
+    "states": []
+   },
+   "with_every_order": {
+    "orders": 48132,
+    "there": [
+     {
+      "state": [
+       "coordinator",
+       "decide",
+       2
+      ],
+      "menu": 5,
+      "orders": 120,
+      "infeasible": 2,
+      "moves": [
+       "WORK"
+      ],
+      "places": [
+       1,
+       2
+      ],
+      "written": false
+     },
+     {
+      "state": [
+       "coordinator",
+       "decide",
+       2
+      ],
+      "menu": 5,
+      "orders": 120,
+      "infeasible": 2,
+      "moves": [
+       "WORK"
+      ],
+      "places": [
+       1,
+       2
+      ],
+      "written": false
+     }
+    ],
+    "all_written": true
+   },
+   "d1t_infeasible_with_facts_reversed": 463
+  },
+  "G0-s2/best.pt": {
+   "sha256": "51e7015842b599a64b9286845d2ca4227c4122f31d68c35cf01d2abbd1895bd1",
+   "states": 1497,
+   "changing": 38,
+   "states_with_known_goal": 916,
+   "changing_with_known_goal": 3,
+   "d1t_wrong": 0,
+   "values_wrong": 108,
+   "with_each_goal": {
+    "goals": 11,
+    "right": [
+     4545
+    ],
+    "infeasible": [
+     12
+    ],
+    "infeasible_as_written": 13,
+    "same_rows": true,
+    "as_written_too": 10,
+    "goals_of_the_others": [
+     "trace"
+    ],
+    "states": [
+     [
+      "executor",
+      "judge",
+      13
+     ]
+    ]
+   },
+   "with_every_order": {
+    "orders": 48132,
+    "there": [
+     {
+      "state": [
+       "executor",
+       "judge",
+       13
+      ],
+      "menu": 5,
+      "orders": 120,
+      "infeasible": 18,
+      "moves": [
+       "WORK"
+      ],
+      "places": [
+       5
+      ],
+      "written": true
+     },
+     {
+      "state": [
+       "executor",
+       "judge",
+       13
+      ],
+      "menu": 5,
+      "orders": 120,
+      "infeasible": 18,
+      "moves": [
+       "WORK"
+      ],
+      "places": [
+       5
+      ],
+      "written": true
+     },
+     {
+      "state": [
+       "executor",
+       "judge",
+       13
+      ],
+      "menu": 5,
+      "orders": 120,
+      "infeasible": 18,
+      "moves": [
+       "WORK"
+      ],
+      "places": [
+       5
+      ],
+      "written": true
+     }
+    ],
+    "all_written": true
+   },
+   "d1t_infeasible_with_facts_reversed": 4092
+  }
+ },
+ "published_on_exam": {
+  "G0-s1/best.pt": {
+   "sha256": "6a56634bcee763e386fd2d018eb692a9d82fe71eb8bf6cd00a186e0203b505d0",
+   "plain": {
+    "right": 8841,
+    "feasible": 0,
+    "infeasible": 135
+   },
+   "word": {
+    "right": 8972,
+    "feasible": 0,
+    "infeasible": 4
+   },
+   "vote": {
+    "right": 8909,
+    "feasible": 0,
+    "infeasible": 67
+   },
+   "word-vote": {
+    "right": 8976,
+    "feasible": 0,
+    "infeasible": 0
+   },
+   "right_ones_lost": 0
+  },
+  "G0-s2/best.pt": {
+   "sha256": "51e7015842b599a64b9286845d2ca4227c4122f31d68c35cf01d2abbd1895bd1",
+   "plain": {
+    "right": 8916,
+    "feasible": 36,
+    "infeasible": 24
+   },
+   "word": {
+    "right": 8941,
+    "feasible": 32,
+    "infeasible": 3
+   },
+   "vote": {
+    "right": 8934,
+    "feasible": 35,
+    "infeasible": 7
+   },
+   "word-vote": {
+    "right": 8944,
+    "feasible": 32,
+    "infeasible": 0
+   },
+   "right_ones_lost": 12
+  }
+ },
+ "several_feasible": {
+  "rows": 1355,
+  "right_one_not_first": 676
+ },
+ "regression": {
+  "right": 8976,
+  "feasible": 0,
+  "infeasible": 0
+ },
+ "outside": {
+  "networks": 90,
+  "seeds_sizes_ways": [
+   10,
+   3,
+   3
+  ],
+  "parameters": [
+   20304,
+   32760,
+   46752
+  ],
+  "whole": {
+   "s05/none-24": {
+    "values": 25,
+    "fresh": 83
+   },
+   "s06/l0-24": {
+    "values": 205,
+    "fresh": 368
+   },
+   "s06/none-32": {
+    "values": 47,
+    "fresh": 82
+   },
+   "s06/random-24": {
+    "values": 95,
+    "fresh": 179
+   },
+   "s08/none-16": {
+    "values": 8,
+    "fresh": 71
+   },
+   "s08/random-32": {
+    "values": 28,
+    "fresh": 55
+   },
+   "s09/none-16": {
+    "values": 775,
+    "fresh": 212
+   },
+   "s09/random-32": {
+    "values": 49,
+    "fresh": 71
+   },
+   "s10/l0-24": {
+    "values": 108,
+    "fresh": 117
+   },
+   "s10/none-16": {
+    "values": 14,
+    "fresh": 74
+   },
+   "s11/random-16": {
+    "values": 16,
+    "fresh": 36
+   },
+   "s11/random-32": {
+    "values": 43,
+    "fresh": 68
+   },
+   "s12/l0-24": {
+    "values": 10,
+    "fresh": 45
+   },
+   "s13/none-32": {
+    "values": 52,
+    "fresh": 58
+   },
+   "s13/random-32": {
+    "values": 114,
+    "fresh": 148
+   }
+  },
+  "without_an_infeasible_move": {
+   "values": 0,
+   "fresh": 0
+  }
+ }
+}

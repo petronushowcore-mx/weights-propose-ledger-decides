@@ -1,0 +1,487 @@
+{"action": "TASK_DELEGATE", "id": "d0300000-53ff2d-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "d0300253-0350fc-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "d0300325-51cd9d-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "RESULT_RETURN", "id": "d0300330-07b4f4-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0300330-07b4f4-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "d0300334-030a44-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "d0300849-3f5868-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "d0300849-3f5868-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "d0300849-3f5868-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0300979-7fe157-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0301117-2ebc75-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0301324-04d339-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0301547-6723fe-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0301595-ffec23-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0301676-8c0f0c-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0301939-f73851-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "d0301939-f73851-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0302056-33f79b-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0302111-8edda8-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0302236-37d445-5", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "d0302236-37d445-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0302513-832bc9-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0302911-a27ef1-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0302937-e4ff29-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0303063-274e65-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "d0303071-ab9ea6-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0303107-21f794-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0303110-64906d-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0303110-64906d-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0303322-07f3c8-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0303917-a55bcf-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "d0304224-459d94-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0304225-cd58ab-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0304281-de83bc-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0304286-3cb5b6-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0304939-086c10-2", "outcome": "ERROR no part left", "state_changed": false, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0305195-04ab11-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0305235-bd69d0-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0305237-98870a-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0305302-1fafd9-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0305437-152d2f-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0305693-44e8b2-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0305747-086656-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0305952-95d35c-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0306255-040d1f-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "d0306632-6c28f8-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0306637-3ccba9-8", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0307111-04ab18-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0307277-cbeee0-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0307350-88eeab-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0307351-8926b6-3", "outcome": "ERROR no part left", "state_changed": false, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0307392-2966f2-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0307679-82f911-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0307683-c3d4ff-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0307687-0d4e0f-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0307834-666b80-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0307839-8acf09-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0307969-c292c8-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0307969-c292c8-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0308351-7ad75c-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0308401-79069b-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0308531-e7cf30-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0308677-04b69e-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0308955-ab6712-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0309160-78114d-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0309439-e0a7eb-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0309676-d420a4-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0309678-d8d205-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0309736-dc5f07-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0309929-0981bf-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0310396-f057ab-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0310399-f9c9f0-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "d0311053-531ccc-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0311100-b684e3-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0311170-622357-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0311523-c3a98d-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0311523-c3a98d-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0311539-aaa3c8-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0311553-c6eff7-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0311636-56ebc0-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0311636-56ebc0-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0311716-5b02a9-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0311727-e12883-8", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0311838-655327-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0312100-884860-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0312100-884860-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0312404-e6cba1-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "d0312627-00599d-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0312769-df67b0-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0312816-1d8d99-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0312817-4d2b06-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "d0312883-073499-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0312927-4d493a-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0312927-4d493a-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0313160-08670e-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "d0313160-08670e-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "RESULT_RETURN", "id": "d0313204-105003-7", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0313495-c69cd8-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0313511-31175e-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0313542-9c212c-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0313722-03326f-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0313799-b02caa-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0313992-eba024-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0314072-ab89fc-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0314234-2c10e5-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0314275-e8b39b-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "RESULT_RETURN", "id": "d0314282-2b0d0b-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0314282-2b0d0b-8", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0314363-a39585-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "d0314363-a39585-5", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0314487-b3364d-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0314487-b3364d-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0314835-b8d4b9-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0315002-bdfbec-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0315064-5d262b-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0315120-8a557e-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0315376-61d079-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0315409-c4012c-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0315409-c4012c-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0315660-650bfc-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0315675-3bd2fb-3", "outcome": "ERROR no part left", "state_changed": false, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0315723-e47c63-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0315740-c30bd1-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0315769-7f3b94-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0316101-7419ba-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0316114-86faad-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0316225-6c4315-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "d0316225-6c4315-5", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0316321-99ffa4-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0316364-068d5b-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0316476-d7395b-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0316617-544d36-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0316849-b4a8ba-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0316849-b4a8ba-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0317052-efdbb7-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0317262-be8983-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0317262-be8983-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0317262-be8983-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0317327-604414-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0317674-fa4601-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0318160-0ade1d-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0318586-062704-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0318693-24eca4-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0318752-df2431-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0318831-c685f6-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0318912-22b73f-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0318912-22b73f-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0318941-ca6eb9-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0318946-d62fa3-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0318949-d2d8ac-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0318984-8ef71e-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0318984-8ef71e-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0319008-0506cf-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0319011-92971a-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0319129-72028f-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0319143-7026e6-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0319171-aa92b3-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0319173-49f187-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "RESULT_RETURN", "id": "d0319174-493601-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0319283-84542d-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "RESULT_RETURN", "id": "d0319557-8863b5-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0319640-2e7f96-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0319897-ee19ff-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "d0319901-a48e5e-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "d0319917-50f225-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "d0319979-c27f21-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "d0319979-c27f21-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "d0320263-0bfe72-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "d0320694-cb303d-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0321064-5c2b7b-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0321236-46de54-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0321236-46de54-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0321546-72b5d6-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0321549-9b8ccb-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0321795-017f0f-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0321844-c86bd5-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0321847-d09b8a-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0321866-024f4f-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0321981-8cd104-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0322007-9e4483-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0322131-cad532-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0322132-559472-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0322132-559472-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0322740-331ceb-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0322821-8f5ea4-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0322857-df26b1-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0322935-520639-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0323820-5a3763-8", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0323923-88234a-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "d0324119-412e70-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0324153-ddfd2c-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0324193-74c102-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0324205-1d68c2-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "d0324205-1d68c2-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0324404-8f5166-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0324645-41b43a-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0324804-0a0c23-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0324880-8c4c82-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0324880-8c4c82-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0324880-8c4c82-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0324885-45ecaf-5", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0324959-609b26-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0324999-e21a37-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0324999-e21a37-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0325221-51595a-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0325221-51595a-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0325739-e171d4-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0326378-be7d2f-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0326610-870b5d-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0326610-870b5d-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0326793-f01880-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0326795-cd0c66-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0326836-9b5096-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0327023-e7590b-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "d0327213-3b71fa-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0327213-3b71fa-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0327412-7fdb58-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "d0327412-7fdb58-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "d0327688-035291-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0327695-d31348-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0327820-f51a23-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0327821-3e8556-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "RESULT_RETURN", "id": "d0327928-830b27-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0327928-830b27-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "d0327934-1118c8-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "d0327934-1118c8-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "d0327934-1118c8-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600000-3f1d4c-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600000-3f1d4c-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600001-207a12-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600008-0afd8c-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600011-14dbad-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600018-a53809-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600018-a53809-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600020-8e4a68-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "f0600030-df066b-5", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600047-937821-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600053-06ffe6-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600056-f1a095-3", "outcome": "COMMITTED", "state_changed": true, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600061-2d086b-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600061-2d086b-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600061-2d086b-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600063-d3cc96-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600082-440b12-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600082-440b12-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600089-2e4d9e-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600104-ae2966-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "f0600107-8e635a-7", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600109-8c85cc-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600110-619bee-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600115-f00ad8-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600118-f83627-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "f0600138-eaa4eb-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600138-eaa4eb-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600141-fa7772-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600141-fa7772-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600143-8f0bd8-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600145-9e64ae-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600174-56d3af-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600175-cb7d3d-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600176-d3b880-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600176-d3b880-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600176-d3b880-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600180-cd41e5-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600183-0d392c-6", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600185-e67892-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600192-b74a0a-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600203-fce819-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "f0600210-042d5a-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600214-1abbfd-5", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600217-b93ef2-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600217-b93ef2-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600228-738609-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600237-d0a54b-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600237-d0a54b-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600240-e5fcda-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600243-f8153d-0", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600254-1f9e39-5", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600266-cbd0f7-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600287-864bf6-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600302-ed9a5c-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600308-71d53c-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600316-437f52-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600317-4888ac-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600318-2366f9-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600329-e1f850-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600332-d7de84-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600337-1bdeef-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600342-fc4c61-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600342-fc4c61-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600344-95ad42-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600367-639a7e-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600376-d6bfea-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600390-f4d878-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600406-62fe98-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "RESULT_RETURN", "id": "f0600407-a03149-5", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600411-190865-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600411-190865-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600415-429edd-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "RESULT_RETURN", "id": "f0600416-099668-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600425-4b6065-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600437-5bf848-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600441-97716b-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600443-dfb268-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600447-4bb268-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600447-4bb268-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "RESULT_RETURN", "id": "f0600449-f5d4d3-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600456-6cdd19-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600456-6cdd19-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600462-b7c050-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600463-ad31ea-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600469-9aec86-4", "outcome": "COMMITTED", "state_changed": true, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600469-9aec86-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600471-b228e6-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600478-781d6f-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600479-d30dc6-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600490-5f034a-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600494-0d8d06-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600494-0d8d06-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600512-88856f-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600518-32f3aa-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "f0600518-32f3aa-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600535-dcf5bc-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600539-611f63-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600539-611f63-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600540-e5a7f9-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600545-a62586-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600560-d97a0e-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600561-45e33b-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600576-bf00ed-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600577-7feeb8-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600578-7fef36-5", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600578-7fef36-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600604-14b749-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600607-8bc483-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600609-8737ae-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600616-4d5c02-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600625-06e27b-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600641-41c283-0", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600647-f398b5-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600652-4275fd-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600659-7c97f6-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600678-3aa7c0-0", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600680-1dc7a7-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600683-97ad77-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600692-71f3de-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600692-71f3de-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600695-ed8c19-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "RESULT_RETURN", "id": "f0600701-813e5a-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600702-725e7d-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600702-725e7d-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600708-777b7b-5", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600708-777b7b-6", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600714-7716de-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600719-8a4431-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600722-3a7d55-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "RESULT_RETURN", "id": "f0600739-0f2289-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600749-b9a9fc-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600750-73bebf-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600762-5f3b09-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600764-49b919-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600782-56e1e5-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600784-c9f612-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600786-8c7363-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600788-4db634-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600795-8c3da4-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600797-31c4af-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600802-6b276b-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600813-504514-6", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "RESULT_RETURN", "id": "f0600816-9f4a02-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600835-7ef51f-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600837-c6be8c-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600842-ede48b-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600842-ede48b-8", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600845-426557-0", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600846-e99dae-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600857-3ad203-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "f0600867-0d02a3-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600896-84204a-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600896-84204a-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600903-e15da2-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600906-d0567a-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600907-cd919a-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "f0600909-a7fb09-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600909-a7fb09-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0600909-a7fb09-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600920-cd5e01-0", "outcome": "COMMITTED", "state_changed": true, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600923-0da5bd-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600930-f4fcd9-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600934-c32b9e-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0600950-b7d09c-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600951-fcecd9-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600958-1b69c7-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600974-2743ac-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600974-2743ac-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0600974-2743ac-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0600984-cb81e2-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600985-57ff8e-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0600993-1719c5-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "RESULT_RETURN", "id": "f0600998-e45b85-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0600998-e45b85-5", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601006-3531ff-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601008-19da1e-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0601010-09ac0e-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0601024-3cdde9-0", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "RESULT_RETURN", "id": "f0601025-48c38f-5", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0601026-d9c557-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0601034-418793-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601041-954d41-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601041-954d41-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0601043-5d61bd-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601046-72f31d-0", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0601055-1aa68b-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601057-24607e-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601071-26ed3c-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601081-f8bd80-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601081-f8bd80-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0601096-9a67c9-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601096-9a67c9-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601103-937558-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601118-c0b3c0-4", "outcome": "ERROR no part left", "state_changed": false, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0601124-a042e6-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "RESULT_RETURN", "id": "f0601126-011017-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601126-011017-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601163-db260f-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0601171-ff3a55-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601171-ff3a55-8", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601174-2b2d8e-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601178-fb764a-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0601179-c6e038-0", "outcome": "COMMITTED", "state_changed": true, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0601203-644e54-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601215-6fe38b-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601216-307126-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0601223-9501b2-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601232-e854bf-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0601234-ed2ab1-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601239-88ad9a-5", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601243-eab7fc-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601254-b7ae07-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0601256-624094-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601262-87cada-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0601265-6f33d8-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0601271-1da3d3-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "RESULT_RETURN", "id": "f0601288-4fa102-5", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0601290-ae9e89-4", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0601292-48b34b-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0601295-b999c8-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601312-201b47-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0601314-4bcfe1-8", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601325-f809c0-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0601341-b79c02-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0601348-8eb814-5", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601357-b1a932-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0601359-ad479c-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601359-ad479c-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601361-7a1c92-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601361-7a1c92-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601361-7a1c92-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0601362-681699-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601368-721905-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601368-721905-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0601378-107703-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601398-f4dde8-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601406-2dc8c2-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601415-23bd7d-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0601418-609b01-5", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601418-609b01-6", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601431-414612-3", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0601443-c51925-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601453-477b61-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601465-eec53b-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601471-c9a9ab-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601471-c9a9ab-4", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601482-89bc16-4", "outcome": "COMMITTED", "state_changed": true, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601507-3accaf-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601507-3accaf-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601522-736d82-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "TASK_ESCALATE", "id": "f0601525-229a56-4", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601536-02f84c-5", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0601537-882e50-2", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_ESCALATE", "id": "f0601549-ad0c62-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601552-34fc13-2", "outcome": "COMMITTED", "state_changed": true, "to": "coordinator"}
+{"action": "RESULT_RETURN", "id": "f0601561-982830-3", "outcome": "COMMITTED", "state_changed": true, "to": "root"}
+{"action": "TASK_DELEGATE", "id": "f0601561-982830-6", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_DELEGATE", "id": "f0601566-eebae4-2", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "coordinator"}
+{"action": "TASK_DELEGATE", "id": "f0601581-5ec2b0-3", "outcome": "code EXECUTION_DENIED", "state_changed": false, "to": "executor"}
+{"action": "TASK_ESCALATE", "id": "f0601598-a39b07-1", "outcome": "COMMITTED", "state_changed": true, "to": "root"}

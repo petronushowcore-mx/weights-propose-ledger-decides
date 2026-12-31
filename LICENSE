@@ -44,7 +44,9 @@ Required Notice: Copyright 2026 Maksim Barziankou (MxBv)
    Attribution: Maksim Barziankou (MxBv), The Urgrund RnD, Our-Family.
 
    No model of another party stands behind the released weights. L0 was trained from
-   random initialization, and G0 was grown from L0.
+   random initialization, and G0 was grown from L0. The 90 networks in s6/data/outside
+   were trained by ChatGPT, at the author's request and on the released rows, with a
+   trainer of its own that is not released. They are under this section as well.
 
    This file, LICENSE, states the terms and is not itself licensed under any of them.
    Between the three sections above and this sentence, every file the repository

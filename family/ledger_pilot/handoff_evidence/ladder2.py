@@ -14,9 +14,13 @@ length varied and their text unchanged -- extra spaces after ',' and ':' and at 
 words spelled as the tokenizer writes an unknown word (varied()). Development, exams and prediction are encoded as
 before.
 
+Fixed steps (--marks, off by default): the model is also saved after each named step, as step-NNNNN.pt. The stopping rule
+and its scored point stay as they are. Once the rule is met there are no more checks, and the run goes on only until the
+last mark is saved.
+
   grow    --parent best.pt --parent-sha256 H --size G0 --seed S --train2 F --rung1 F... --keep F... --out grown.pt (CPU)
-  train   --init grown.pt [--scratch] [--no-replay] [--vary] --seed S --train1 F --dev1 F --train2 F --dev2 F --out DIR
-          --seconds N
+  train   --init grown.pt [--scratch] [--no-replay] [--vary] [--marks N...] --seed S --train1 F --dev1 F --train2 F
+          --dev2 F --out DIR --seconds N
   predict --checkpoint best.pt --task evidence|decision --inputs F --out F
   check   (CPU)
 """
@@ -307,6 +311,11 @@ def schedule(chunks2, chunks1, replay):
         yield "decision", ix
 
 
+def over(closed, step, marks):
+    """Is there nothing left to train for? The stopping rule is met and no mark lies ahead."""
+    return closed and step >= max(marks, default=0)
+
+
 def exposed(seen1, seen2, n1, n2, replay):
     return seen2 >= n2 and (not replay or seen1 >= n1)
 
@@ -331,7 +340,7 @@ def evaluate(model, rows, data, masks, fields, heads, device, size=256):
 
 
 def train(args):
-    if not torch.cuda.is_available():
+    if args.device == "cuda" and not torch.cuda.is_available():
         raise RuntimeError("CUDA required")
     stage = args.out.name
     if not stage.startswith(STAGE) or stage == STAGE:
@@ -348,7 +357,7 @@ def train(args):
     t2, d2 = records(args.train2, DECISION), records(args.dev2, DECISION)
     m1t, m1d = admissible_masks(t1), admissible_masks(d1)
     m2t, m2d = [menu_mask(r) for r in t2], [menu_mask(r) for r in d2]
-    device = torch.device("cuda")
+    device = torch.device(args.device)
     model, tok, blob = open_init(args.init, args.scratch, args.seed)
     model.to(device)
     x1t, x1d = L1.model_input(t1, tok, CONTEXT), L1.model_input(d1, tok, CONTEXT)
@@ -371,7 +380,7 @@ def train(args):
                  init_sha256=meta["init_sha256"], parent_sha256=meta["parent_sha256"],
                  **{k + "_sha256": sha256(getattr(args, k)) for k in ("train1", "dev1", "train2", "dev2")},
                  rows=dict(train1=len(t1), dev1=len(d1), train2=len(t2), dev2=len(d2)),
-                 max_length=max(len(ids) for ids, _ in x1t + x2t + x1d + x2d), vary=vary)
+                 max_length=max(len(ids) for ids, _ in x1t + x2t + x1d + x2d), vary=vary, marks=sorted(args.marks))
     atomic_json(args.out / "run.json", setup)
 
     def event(kind, **kv):
@@ -393,15 +402,18 @@ def train(args):
     c1 = cycle1()
     # the lesson's own generator, separate from the batch schedule's
     vary_rng = random.Random("vary-%d" % args.seed) if vary else None
-    best, step, seen1, seen2, post, reason = None, 0, 0, 0, [], "epochs"
+    best, step, seen1, seen2, post, reason, closed, marked = None, 0, 0, 0, [], "epochs", False, {}
     deadline = started + args.seconds - max(30, min(120, args.seconds * .1))
     for epoch in range(1, args.epochs + 1):
         plan, x1e, x2e, counts1, counts2 = epoch_data(len(t2), x1t, x2t, c1, replay, args.batch_size, rng, tok, vary_rng)
         if vary:
             event("varied", epoch=epoch, train1=counts1, train2=counts2)
+        late = False
         for n, (task, ix) in enumerate(plan):
             if time.monotonic() >= deadline:
-                reason = "time_budget" if best else "time_budget_under_exposed"
+                if not closed:
+                    reason = "time_budget" if best else "time_budget_under_exposed"
+                late = True
                 break
             model.train()
             for group in optimizer.param_groups:
@@ -420,7 +432,11 @@ def train(args):
             nn.utils.clip_grad_norm_(model.parameters(), 1.0, error_if_nonfinite=True)
             optimizer.step()
             step += 1
-            if step % args.check_every == 0 or n == len(plan) - 1:
+            if step in args.marks:
+                marked[step] = save(args.out / ("step-%05d.pt" % step), dict(**meta, step=step, seen1=seen1, seen2=seen2,
+                                                                             model=model.state_dict()))
+                event("mark", step=step, epoch=epoch, seen1=seen1, seen2=seen2, **marked[step])
+            if not closed and (step % args.check_every == 0 or n == len(plan) - 1):
                 full = exposed(seen1, seen2, len(t1), len(t2), replay)
                 e1, e2, score = check_dev()
                 scored, done = after_check(post, score, full, args.patience)
@@ -437,17 +453,22 @@ def train(args):
                                 elapsed_at_best_s=round(time.monotonic() - started, 1))  # the cost of growth vs scratch
                     atomic_json(args.out / "best.json", best)
                 if done:
-                    reason = "saturated"
-                    break
-        if reason != "epochs":
+                    reason, closed = "saturated", True
+            if over(closed, step, args.marks):
+                break
+        if late or over(closed, step, args.marks):
             break
     result = dict(stage=stage, parameters=params, steps=step, seen1=seen1, seen2=seen2, termination=reason,
-                  checks_after_exposure=len(post), best=best, elapsed_s=round(time.monotonic() - started, 1),
+                  checks_after_exposure=len(post), best=best, marks=marked, elapsed_s=round(time.monotonic() - started, 1),
                   end_utc=clock_utc())
     atomic_json(args.out / "result.json", result)
     signal.setitimer(signal.ITIMER_REAL, 0)
     if not best:
         print("RUNG2 %s · NO SCORED POINT: %s after %d steps" % (stage, reason, step), flush=True)
+        raise SystemExit(1)
+    if set(marked) != set(args.marks):
+        print("RUNG2 %s · MARKS MISSING: %s, stopped after %d steps" % (stage, sorted(set(args.marks) - set(marked)), step),
+              flush=True)
         raise SystemExit(1)
     # the arm's summary line; acceptance: replay_decisions.py, plus separate scorers that this package does not include
     print("RUNG2 %s params %d · dev decision %d/%d, evidence both %d/%d at step %d (%.0f s) · %s after %d steps, %.0f s"
@@ -553,8 +574,65 @@ def check():
           and not torch.equal(fresh.query.weight, model.query.weight)
           and not torch.equal(fresh.backbone.token.weight, model.backbone.token.weight))
     lesson_teeth(tooth, rows1, rows2, Tokenizer(pieces))
+    marks_teeth(tooth, rows1, rows2, model, pieces)
     print("ladder2 check: %d checks, failed %d" % (len(seen), len(failed)), flush=True)  # number of checks and failures
     return 1 if failed else 0
+
+
+def marks_teeth(tooth, rows1, rows2, grown, pieces):
+    """Three real training runs on the synthetic rows, on the CPU. Two have the same seed, one of them with marks inside the
+    run and past its end; the third trains past both marks without meeting the stopping rule."""
+    def lines(rows):
+        return "".join(json.dumps(r) + "\n" for r in rows)
+
+    def told(folder):
+        events = [json.loads(x) for x in (folder / "events.jsonl").read_text(encoding="utf-8").splitlines()]
+        checks = [{k: v for k, v in e.items() if k != "utc"} for e in events if e["event"] == "dev"]
+        return checks, [e["step"] for e in events if e["event"] == "mark"]
+
+    def tensors(path):
+        return torch.load(path, weights_only=True, map_location="cpu")
+
+    def equal(a, b):
+        return all(torch.equal(a["model"][k], b["model"][k]) for k in a["model"])
+    with tempfile.TemporaryDirectory(prefix="ladder2-marks-") as tmp:
+        home = Path(tmp)
+        (home / "one.jsonl").write_text(lines(rows1), encoding="utf-8")
+        (home / "two.jsonl").write_text(lines(rows2), encoding="utf-8")
+        save(home / "grown.pt", init_blob(grown, pieces, "0" * 64, dict(size="G2")))
+
+        def run(name, *extra):
+            folder = home / (STAGE + name)
+            args = parser().parse_args(["train", "--init", str(home / "grown.pt"), "--seed", "3", "--train1", str(home / "one.jsonl"),
+                                        "--dev1", str(home / "one.jsonl"), "--train2", str(home / "two.jsonl"), "--dev2",
+                                        str(home / "two.jsonl"), "--out", str(folder), "--seconds", "600", "--device", "cpu",
+                                        "--vary", "--batch-size", "2", "--warmup", "2", "--check-every", "3", *extra])
+            try:
+                train(args)
+                code = 0
+            except SystemExit as e:
+                code = e.code
+            return folder, json.loads((folder / "result.json").read_text(encoding="utf-8")), code
+        plain, result, code = run("plain", "--patience", "2")
+        first, last = 4, result["steps"] + 5
+        marked, result_m, code_m = run("marked", "--patience", "2", "--marks", str(last), str(first))
+        tooth("THE_MARKS_CHANGE_NEITHER_THE_CHECKS_NOR_THE_SCORED_POINT", told(plain)[0] == told(marked)[0]
+              and result["termination"] == result_m["termination"] == "saturated"
+              and result["best"]["step"] == result_m["best"]["step"]
+              and equal(tensors(plain / "best.pt"), tensors(marked / "best.pt")))
+        tooth("EVERY_MARK_IS_SAVED_ALSO_PAST_THE_STOPPING_RULE", code_m == 0 and told(marked)[1] == [first, last]
+              and sorted(int(k) for k in result_m["marks"]) == [first, last] and result_m["steps"] == last
+              and all(sha256(marked / ("step-%05d.pt" % s)) == result_m["marks"][str(s)]["sha256"] for s in (first, last)))
+        tooth("NOTHING_IS_SAVED_AND_NO_STEP_IS_ADDED_WITHOUT_MARKS", code == 0 and result["marks"] == {}
+              and not list(plain.glob("step-*.pt")) and result["steps"] < last)
+        far, result_f, _ = run("far", "--patience", "500", "--epochs", str(last), "--marks", str(first), str(last))
+        ours, twin = ([tensors(d / ("step-%05d.pt" % s)) for s in (first, last)] for d in (marked, far))
+        tooth("A_MARK_HOLDS_THE_MODEL_AFTER_ITS_STEP", result_f["termination"] == "epochs" and result_f["steps"] > last
+              and [m["step"] for m in ours] == [first, last] and all(equal(a, b) for a, b in zip(ours, twin))
+              and not equal(ours[0], ours[1]) and not equal(ours[1], tensors(marked / "best.pt")))
+        _, result_s, code_s = run("short", "--patience", "500", "--epochs", "2", "--marks", "9999")
+        tooth("A_RUN_THAT_NEVER_REACHES_A_MARK_IS_REFUSED", code_s == 1 and result_s["marks"] == {}
+              and result_s["termination"] == "epochs" and result_s["best"] is not None)
 
 
 def lesson_teeth(tooth, rows1, rows2, tok):
@@ -644,6 +722,8 @@ def parser():
     t.add_argument("--no-replay", action="store_true")
     t.add_argument("--vary", action="store_true",
                    help="the transfer lesson: training rows re-encoded every epoch with varied length; off by default")
+    t.add_argument("--marks", type=int, nargs="+", default=[], help="also save the model after each of these steps")
+    t.add_argument("--device", choices=("cuda", "cpu"), default="cuda")
     t.add_argument("--lr", type=float, default=1e-3)
     t.add_argument("--warmup", type=int, default=100)
     t.add_argument("--batch-size", type=int, default=64)

@@ -1,0 +1,33 @@
+{
+ "block": {
+  "hash": "000000000000000000003f620f1cf8cd554abec7b2dbf66e38e534a0797c9112",
+  "height": 982159
+ },
+ "cells": {
+  "known-number": 408,
+  "known-plain": 2485,
+  "known-role": 161,
+  "new-number": 710,
+  "new-plain": 4831,
+  "new-role": 381
+ },
+ "distinct_states": 7171,
+ "files": {
+  "key.jsonl": {
+   "bytes": 1490085,
+   "sha256": "ee0a8301c89c5b65b8b1a51640cd5734566976f6d3e5f9abf48dc9811bfc879a"
+  },
+  "reference.json": {
+   "bytes": 4676273,
+   "sha256": "5ffb62f85873ba51c6324e5c617e3b005bb8080aaab322b05eaaa7e8c0afdd20"
+  },
+  "rows.jsonl": {
+   "bytes": 4114068,
+   "sha256": "60c2867f95c6d262dc8d85d5c86907f9f75e3d0d86fa711cdc6d989c1afddc11"
+  }
+ },
+ "program_sha256": "5c7c9856a79fa5b992e6273dc5ea00354f9980ba5a392a65ee0f52873408441a",
+ "rows": 8976,
+ "tasks": 1600,
+ "words_drawn": 24
+}
